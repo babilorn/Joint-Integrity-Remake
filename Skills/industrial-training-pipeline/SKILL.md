@@ -31,9 +31,10 @@ Always load settings from the repository root before generating code or audio:
 
 ## Stage 2 — Realistic Voiceover (Gemini 3.8 Flash TTS)
 1. Configure `.env` from `.env.example` (`GEMINI_API_KEY`, `GEMINI_TTS_VOICE`, `GEMINI_TTS_MODEL=gemini-3.8-flash-tts`, `VOICE_SPEED`).
-2. Run `python generate_gemini_tts.py` to synthesize per-scene WAVs via `google-genai` (`v1beta` Interactions API), trim dead air, normalize to **`-16 LUFS` / `48 kHz` stereo MP3**, and generate `audio_gemini/timings.json`.
-3. Recommended voices: `Kore` (clear female instructor), `Sulafat` (warm female), `Charon` (authoritative male), `Puck` (friendly male).
-- **Gate:** Every scene in `audio_gemini/timings.json` has a non-empty normalized MP3 and exact `durationInFrames`.
+2. Run `python generate_gemini_tts.py` to synthesize per-scene WAVs via `google-genai` (`v1beta` Interactions API), trim dead air cleanly (`silenceremove` at `-46 dB` / `-50 dB` tail so pauses > `0.35s` are tightened without clipping final Thai syllables like `ครับ`/`ค่ะ`), normalize to **`-16 LUFS` / `48 kHz` stereo MP3**, and generate `audio_gemini/timings.json`.
+3. Recommended voices: `Kore` (clear female instructor), `Sulafat` (warm female), `Charon` (natural senior male engineer — auto-adapts `ค่ะ` → `ครับ`), `Puck` (friendly male).
+4. **Quota note:** `gemini-3.8-flash-tts` Free Tier is 10 requests/day; for high-volume episodes or fallback using the exact same voice catalog, switch `GEMINI_TTS_MODEL=gemini-3.8-flash-lite-tts`.
+- **Gate:** Every scene in `audio_gemini/timings.json` has a non-empty normalized MP3, exact `durationInFrames`, and zero long dead-air gaps.
 
 ## Stage 3 — Visual Graphics (2D / 3D / Hybrid)
 Choose the visual skill matching the episode:
@@ -59,11 +60,12 @@ Use `Skills/ffmpeg-skill/SKILL.md` (runnable scripts in `Skills/ffmpeg-skill/scr
 - Lossless video stream-copy (`-c:v copy`) when replacing/upgrading audio tracks (`python generate_gemini_tts.py --mux`).
 - Platform compliance checks, contact-sheet inspection (`look.py`), loudness verification, and delivery exports (`export.py`, `templates/youtube.json`, etc.).
 
-## Stage 6 — Mandatory Audio & Video QA Gate (`earshot` + `ffprobe`)
+## Stage 6 — Mandatory Audio, Sync & Video QA Gate (`earshot` + `ffprobe`)
 Before delivering any final MP4:
 1. Run `ffprobe` to verify `1920×1080`, `30 fps`, H.264, AAC `48 kHz` stereo.
 2. Run **Earshot `measure`** (`Skills/earshot/SKILL.md`) and verify:
    - Integrated loudness: **`-16.0 ± 0.5 LUFS`**
    - True peak: **`≤ -1.5 dBTP`**
    - Clipped samples: **`0`**
-3. Inspect contact sheet / keyframe stills to confirm Thai typography, HUD contrast, and 3D framing clearance.
+   - Silence ratio (`digital_silence_frac`): **`< 8%`** (no awkward multi-second dead air between scenes).
+3. **Mandatory Picture-to-Voice Sync Check:** Inspect rendered video frames alongside the audio track to verify that **every key visual beat** (e.g., warning banners, measurement readouts like `0.5 mm.`, and `✓ PASSED` stamps) appears **right on the matching spoken line** — never several seconds early or late. If dubbing over an existing render, apply 2-point piecewise video retiming (`setpts`) per scene to lock visual beats to narration.

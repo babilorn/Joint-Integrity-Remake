@@ -4,6 +4,9 @@
 *.mkv
 *.wav
 audio_gemini/raw/
+audio_gemini_*/raw/
+audio_gemini_*/tight/
+audio_gemini_*/synced/
 
 # Secrets & environment files
 .env

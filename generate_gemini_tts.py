@@ -255,13 +255,27 @@ def build_synced_master_audio(
     )
 
 
-def mux_videos(master_wav: Path, workspace: Path, target_videos: list[str]) -> None:
+DEFAULT_MALE_STYLE = (
+    "Natural, relaxed, warm, conversational yet authoritative Thai male senior piping engineer "
+    "and industrial trainer. Speak smoothly like explaining to colleagues on site — natural "
+    "Thai cadence and breathing pauses, not robotic or stiff newsreader tone, with clear natural "
+    "pronunciation of English engineering terms (ASME PCC-1, Flange Alignment, Isolation Blind List, "
+    "Class Rating, ISO Drawing, Job Owner, Joint Checker, Centerline High-Low, Parallelism)."
+)
+
+
+def mux_videos(
+    master_wav: Path,
+    workspace: Path,
+    target_videos: list[str],
+    out_suffix: str = "gemini-tts",
+) -> None:
     for name in target_videos:
         src = workspace / name
         if not src.exists():
             continue
         stem = src.stem
-        dst = workspace / f"{stem}-gemini-tts.mp4"
+        dst = workspace / f"{stem}-{out_suffix}.mp4"
         print(f"Muxing {src.name} -> {dst.name} ...", flush=True)
         subprocess.run(
             [
@@ -309,10 +323,25 @@ def main() -> None:
     parser.add_argument("--model", default=default_model, help="Gemini TTS model")
     parser.add_argument("--voice", default=default_voice, help="Prebuilt voice name (e.g., Kore, Charon, Sulafat)")
     parser.add_argument("--speed", type=float, default=default_speed, help="Speech tempo multiplier (e.g., 1.06)")
-    parser.add_argument("--style", default=DEFAULT_STYLE, help="Speech style annotation")
+    parser.add_argument("--style", default="", help="Speech style annotation (auto-selected by voice gender if omitted)")
+    parser.add_argument("--male", action="store_true", help="Adapt Thai polite particle ค่ะ -> ครับ and use natural male engineer style")
     parser.add_argument("--force", action="store_true", help="Re-synthesize even if raw WAV exists")
     parser.add_argument("--mux", action="store_true", help="Mux synced audio onto existing MP4s")
+    parser.add_argument(
+        "--targets",
+        nargs="+",
+        default=[
+            "joint-integrity-hybrid.mp4",
+            "joint-integrity-3d.mp4",
+            "joint-integrity-pilot.mp4",
+        ],
+        help="Target MP4 filenames to mux when --mux is enabled",
+    )
+    parser.add_argument("--out-suffix", default="gemini-tts", help="Output filename suffix for muxed MP4s")
     args = parser.parse_args()
+
+    is_male = args.male or args.voice.lower() in {"charon", "puck", "fenrir", "orus", "alnilam", "rasalgethi"}
+    style = args.style or (DEFAULT_MALE_STYLE if is_male else DEFAULT_STYLE)
 
     workspace = Path.cwd()
     script_path = workspace / args.script
@@ -324,7 +353,7 @@ def main() -> None:
     raw_dir.mkdir(parents=True, exist_ok=True)
 
     api_key = load_api_key(env_map)
-    client = genai.Client(api_key=api_key, http_options={"api_version": "v1beta"})
+    client = genai.Client(api_key=api_key, http_options={"api_version": "v1beta", "timeout": 60000})
 
     scenes = data["scenes"]
     scenes_meta = []
@@ -333,6 +362,8 @@ def main() -> None:
     for idx, scene in enumerate(scenes):
         sid = scene["id"]
         narration = scene["narration"]
+        if is_male:
+            narration = narration.replace("ค่ะ", "ครับ")
         raw_wav = raw_dir / f"{sid}.wav"
         norm_mp3 = out_dir / f"{sid}.mp3"
 
@@ -342,7 +373,7 @@ def main() -> None:
                 client=client,
                 text=narration,
                 voice=args.voice,
-                style=args.style,
+                style=style,
                 model=args.model,
                 out_wav=raw_wav,
             )
@@ -392,11 +423,8 @@ def main() -> None:
         mux_videos(
             master_wav,
             workspace,
-            [
-                "joint-integrity-hybrid.mp4",
-                "joint-integrity-3d.mp4",
-                "joint-integrity-pilot.mp4",
-            ],
+            args.targets,
+            out_suffix=args.out_suffix,
         )
 
 

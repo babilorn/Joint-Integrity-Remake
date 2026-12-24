@@ -1,0 +1,59 @@
+{
+  "title": "Joint Integrity Part 1/4 — Remake Pilot (12:25–14:51)",
+  "ttsEngine": "gemini:gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalFrames": 3482,
+  "scenes": [
+    {
+      "id": "scene1_intro",
+      "title": "เอกสารที่จำเป็น & Flange Alignment",
+      "subtitle": "เอกสารที่จำเป็น และเกณฑ์ตรวจสอบ Flange Alignment (ASME PCC-1)",
+      "audioFile": "audio/scene1_intro.mp3",
+      "audioDurationSec": 8.439,
+      "durationInFrames": 289
+    },
+    {
+      "id": "scene2_isolation_blind",
+      "title": "1. Isolation Blind List",
+      "subtitle": "1. Isolation Blind List — ตรวจสอบตำแหน่ง จำนวน ขนาด และ Class Rating ของหน้าแปลน",
+      "audioFile": "audio/scene2_isolation_blind.mp3",
+      "audioDurationSec": 12.659,
+      "durationInFrames": 416
+    },
+    {
+      "id": "scene3_iso_drawing",
+      "title": "2. Piping Isometric Drawing",
+      "subtitle": "2. ISO Drawing — เทียบขนาดและ Class Rating กับ Isolation Blind List และหน้างานจริง (หากไม่ตรง แจ้ง Job Owner)",
+      "audioFile": "audio/scene3_iso_drawing.mp3",
+      "audioDurationSec": 17.619,
+      "durationInFrames": 565
+    },
+    {
+      "id": "scene4_check_sheet",
+      "title": "3. Flange Assembly Check Sheet",
+      "subtitle": "3. Flange Assembly Check Sheet — บันทึกค่าจริงและตรวจสอบ Flange Alignment ตาม ASME PCC-1",
+      "audioFile": "audio/scene4_check_sheet.mp3",
+      "audioDurationSec": 18.17,
+      "durationInFrames": 581
+    },
+    {
+      "id": "scene5_centerline",
+      "title": "Joint Checker Trick Point — Centerline High/Low",
+      "subtitle": "Centerline High/Low ≤ 1.5 mm — วัด 4 มุมรอบขอบ OD (ห่าง 90°) ยึดค่าสูงสุด (ตัวอย่าง: 0.5 mm)",
+      "audioFile": "audio/scene5_centerline.mp3",
+      "audioDurationSec": 27.459,
+      "durationInFrames": 860
+    },
+    {
+      "id": "scene6_parallelism",
+      "title": "Joint Checker Trick Point — Parallelism",
+      "subtitle": "Parallelism ≤ 0.8 mm — ผลต่างช่องว่างกว้างสุดและแคบสุดฝั่งตรงข้ามไม่เกิน 0.8 mm (ตัวอย่าง: 0 mm → Passed)",
+      "audioFile": "audio/scene6_parallelism.mp3",
+      "audioDurationSec": 23.898,
+      "durationInFrames": 771
+    }
+  ]
+}
