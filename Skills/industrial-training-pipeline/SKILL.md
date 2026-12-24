@@ -5,6 +5,11 @@ description: Master orchestrator skill for producing 16:9 1080p (30 fps) industr
 
 # Industrial Training Video — Master Production Pipeline
 
+> [!IMPORTANT]
+> **Mandatory Storyboard & Render Approval Gate (กฎเหล็กก่อนเรนเดอร์):**
+> 1. **ต้องจัดทำและส่ง Storyboard ให้ผู้ใช้ตรวจสอบก่อนเสมอ** (ระบุ Shot-by-Shot, อุปกรณ์/กราฟิกในแต่ละฉาก, มุมกล้อง, ข้อความ/ตัวเลขเทคนิค, และคิวเสียง SFX/BGM)
+> 2. **ห้ามสั่งเรนเดอร์วิดีโอเต็ม (`npx remotion render` / full MP4 export) โดยพลการ** — ต้องแสดง Storyboard + ภาพนิ่งตัวอย่าง (Keyframe Stills) ให้ผู้ใช้ตรวจและได้รับคำสั่งอนุญาต **"เรนเดอร์"** ก่อนทุกครั้ง
+
 This is the top-level orchestrator for the **Joint Integrity Remake** Starter Kit. Follow these 6 stages in order, delegating to the specialized skills inside `Skills/`.
 
 ## Shared Design System & Assets
@@ -18,11 +23,11 @@ Always load settings from the repository root before generating code or audio:
 
 ---
 
-## Stage 1 — Script & Equipment Storyboard
+## Stage 1 — Script & Equipment Storyboard (**Approval Gate #1**)
 1. Extract or author the verbatim technical narration and verify every standard, dimension, and tolerance (e.g., ASME PCC-1, `≤ 1.5 mm`, `≤ 0.8 mm`).
 2. Write `Skills/script.json` with `scenes[]`: `{ id, title, narration, subtitle }`.
-3. Map each scene to a visual shot (see `Skills/storyboard_3d_equipment.md` as reference).
-- **Gate:** Every technical term and tolerance is verified before audio synthesis.
+3. Draft the complete shot-by-shot **Storyboard** (equipment, camera angles, 2D/3D overlays, tolerance callouts, and SFX/BGM cues — see `Skills/storyboard_3d_equipment.md` as reference).
+- **Mandatory Gate:** Present the Script & Storyboard to the user for review and wait for approval before proceeding to full visual production.
 
 ## Stage 2 — Realistic Voiceover (Gemini 3.8 Flash TTS)
 1. Configure `.env` from `.env.example` (`GEMINI_API_KEY`, `GEMINI_TTS_VOICE`, `GEMINI_TTS_MODEL=gemini-3.8-flash-tts`, `VOICE_SPEED`).
@@ -36,7 +41,8 @@ Choose the visual skill matching the episode:
 - **Pure 3D CAD / PBR Equipment:** `Skills/industrial-training-3d/SKILL.md`
 - **Pure 2D Motion Graphics:** `Skills/industrial-training-2d/SKILL.md`
 
-Load fonts directly from `assets/fonts/` via `@font-face` / `staticFile("fonts/...")` so rendering works 100% offline on any machine. Render 3–4 representative stills (`npx remotion still`) and visually inspect before full 1080p render (`--codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=192k`).
+Load fonts directly from `assets/fonts/` via `@font-face` / `staticFile("fonts/...")` so rendering works 100% offline on any machine. Render 3–4 representative stills (`npx remotion still`) and visually inspect them.
+- **Mandatory Render Approval Gate (#2):** Present the Storyboard summary + rendered keyframe stills to the user and **wait for explicit user approval ("เรนเดอร์")** before running any full 1080p render (`--codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=192k`). Never start a full render without user permission.
 
 ## Stage 4 — Clean Industrial Training Mix (SFX + Ducked BGM)
 Follow `Skills/real-sound/SKILL.md` and `Skills/earshot/SKILL.md` with the **Clean Industrial Training Mix** profile from `brand.json`:

@@ -40,10 +40,11 @@ Produce studio-lit 16:9 1080p (30 fps) 3D technical training videos showcasing p
    - Sync `<Audio src={staticFile(scene.audioFile)} />` inside each `<Sequence>` plus a lower-third subtitle pill.
    - **Done when:** `npx tsc --noEmit` passes with zero errors.
 
-4. **Sound Mix, Visual QA & Render**
+4. **Sound Mix, Visual QA & Render (Approval Gate)**
    - Apply **Clean Industrial Training Mix** (`Skills/real-sound/SKILL.md` + `Skills/earshot/SKILL.md`): VO `-16 LUFS` + subtle Earshot SFX + optional ducked BGM (`-28` to `-32 dB`).
    - Render 4 keyframe stills across hero, exploded view, and macro measurement shots (`npx remotion still src/index.ts <CompId> out/previews3d/<shot>.png --frame=<N>`) and inspect every still for framing clearance, taper/mesh orientation, z-fighting, and HUD contrast.
-   - Render final 1080p MP4:
+   - **Mandatory Approval Gate:** Present the Storyboard + preview stills to the user and **wait for explicit approval ("เรนเดอร์")** before running the full MP4 render.
+   - Render final 1080p MP4 only after user approval:
      ```sh
      npx remotion render src/index.ts <CompId> out/<name>-3d.mp4 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=192k
      ```

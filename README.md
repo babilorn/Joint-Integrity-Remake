@@ -32,8 +32,9 @@ Joint-Integrity-Remake/
 
 ---
 
-## มาตรฐานระบบเสียง (Clean Industrial Training Mix)
+## มาตรฐานการทำงาน & ระบบเสียง (Approval Gate & Clean Mix)
 
+- **Storyboard & Render Approval Gate (กฎเหล็ก):** ต้องจัดทำและส่ง **Storyboard + ภาพนิ่งตัวอย่าง (Keyframe Stills)** ให้ผู้ใช้ตรวจสอบก่อนเสมอ และ **ห้ามสั่งเรนเดอร์เต็มจนกว่าจะได้รับอนุญาต ("เรนเดอร์")**
 - **Voiceover (Gemini 3.8 Flash TTS):** `-16.0 LUFS` integrated, `48 kHz` stereo
 - **SFX (Earshot SFX Bank):** ใส่เฉพาะจุดสำคัญแบบนุ่มนวล (เปลี่ยนซีน, ติ๊กเช็กลิสต์, เตือนสเปกไม่ตรง, ปั๊ม `✓ PASSED`)
 - **BGM (Corporate Soft Bed):** เบาและไม่กวนเสียงบรรยาย (ducking `-28` ถึง `-32 dB` ใต้เสียงพูด)
