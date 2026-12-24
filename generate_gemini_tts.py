@@ -41,26 +41,37 @@ DEFAULT_STYLE = (
 )
 
 
-def load_api_key() -> str:
-    """Resolve GEMINI_API_KEY from environment or known local .env files."""
-    key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if key:
-        return key
-
+def load_env_defaults() -> dict[str, str]:
+    """Load key=value pairs from local .env or fallback .env files into a dict."""
+    loaded: dict[str, str] = {}
     candidate_envs = [
         Path.cwd() / ".env",
         Path(r"C:\Users\user4\lemo-opuscar\automation\.env"),
         Path(r"C:\Users\user4\Documents\video-pipeline\.env"),
     ]
-    for env_path in candidate_envs:
+    for env_path in reversed(candidate_envs):
         if env_path.exists():
             for line in env_path.read_text(encoding="utf-8", errors="ignore").splitlines():
                 line = line.strip()
-                if line.startswith("GEMINI_API_KEY="):
-                    val = line.split("=", 1)[1].strip().strip('"').strip("'")
-                    if val:
-                        return val
+                if not line or line.startswith("#") or "=" not in line:
+                    continue
+                k, v = line.split("=", 1)
+                k = k.strip()
+                v = v.strip().strip('"').strip("'")
+                if k and v:
+                    loaded[k] = v
+    return loaded
 
+
+def get_env_setting(key: str, default: str, env_map: dict[str, str]) -> str:
+    return os.environ.get(key, "").strip() or env_map.get(key, "").strip() or default
+
+
+def load_api_key(env_map: dict[str, str]) -> str:
+    """Resolve GEMINI_API_KEY from environment or known local .env files."""
+    key = get_env_setting("GEMINI_API_KEY", "", env_map)
+    if key:
+        return key
     raise RuntimeError(
         "GEMINI_API_KEY not found. Set the GEMINI_API_KEY environment variable or place it in .env."
     )
@@ -135,15 +146,18 @@ def synthesize_scene(
     raise RuntimeError(f"Failed to synthesize {out_wav.name}: {last_err}")
 
 
-def normalize_clip(in_wav: Path, out_mp3: Path) -> float:
-    """Trim outer dead air and loudnorm to -16 LUFS, 48kHz stereo MP3."""
-    af = (
-        "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-45dB,"
-        "areverse,"
-        "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-45dB,"
-        "areverse,"
-        "loudnorm=I=-16:TP=-1.5:LRA=11"
-    )
+def normalize_clip(in_wav: Path, out_mp3: Path, speed: float = 1.0) -> float:
+    """Trim outer dead air, optionally adjust speech speed, and loudnorm to -16 LUFS, 48kHz stereo MP3."""
+    filters = [
+        "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-45dB",
+        "areverse",
+        "silenceremove=start_periods=1:start_duration=0.05:start_threshold=-45dB",
+        "areverse",
+    ]
+    if abs(speed - 1.0) > 0.001:
+        filters.append(f"atempo={speed:.4f}")
+    filters.append("loudnorm=I=-16:TP=-1.5:LRA=11")
+    af = ",".join(filters)
     subprocess.run(
         [
             "ffmpeg",
@@ -284,11 +298,17 @@ def mux_videos(master_wav: Path, workspace: Path, target_videos: list[str]) -> N
 
 
 def main() -> None:
+    env_map = load_env_defaults()
+    default_model = get_env_setting("GEMINI_TTS_MODEL", "gemini-3.8-flash-tts", env_map)
+    default_voice = get_env_setting("GEMINI_TTS_VOICE", "Kore", env_map)
+    default_speed = float(get_env_setting("VOICE_SPEED", "1.0", env_map))
+
     parser = argparse.ArgumentParser(description="Generate Gemini 3.8 Flash TTS narration.")
     parser.add_argument("--script", default="Skills/script.json", help="Path to script.json")
     parser.add_argument("--out-dir", default="audio_gemini", help="Output directory for audio")
-    parser.add_argument("--model", default="gemini-3.8-flash-tts", help="Gemini TTS model")
-    parser.add_argument("--voice", default="Kore", help="Prebuilt voice name (e.g., Kore, Sulafat, Aoede)")
+    parser.add_argument("--model", default=default_model, help="Gemini TTS model")
+    parser.add_argument("--voice", default=default_voice, help="Prebuilt voice name (e.g., Kore, Charon, Sulafat)")
+    parser.add_argument("--speed", type=float, default=default_speed, help="Speech tempo multiplier (e.g., 1.06)")
     parser.add_argument("--style", default=DEFAULT_STYLE, help="Speech style annotation")
     parser.add_argument("--force", action="store_true", help="Re-synthesize even if raw WAV exists")
     parser.add_argument("--mux", action="store_true", help="Mux synced audio onto existing MP4s")
@@ -303,7 +323,7 @@ def main() -> None:
     raw_dir = out_dir / "raw"
     raw_dir.mkdir(parents=True, exist_ok=True)
 
-    api_key = load_api_key()
+    api_key = load_api_key(env_map)
     client = genai.Client(api_key=api_key, http_options={"api_version": "v1beta"})
 
     scenes = data["scenes"]
@@ -329,7 +349,7 @@ def main() -> None:
         else:
             print(f"[{idx+1}/{len(scenes)}] Reusing cached {raw_wav.name}", flush=True)
 
-        dur = normalize_clip(raw_wav, norm_mp3)
+        dur = normalize_clip(raw_wav, norm_mp3, speed=args.speed)
         pad = 1.8 if idx == len(scenes) - 1 else 1.2
         dur_frames = round((dur + pad) * fps)
         total_frames += dur_frames
