@@ -8,6 +8,7 @@ audio_gemini/raw/
 # Secrets & environment files
 .env
 .env.*
+!.env.example
 *.key
 *.pem
 
