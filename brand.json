@@ -1,0 +1,77 @@
+{
+  "brandName": "Joint Integrity Industrial Training",
+  "standard": "ASME PCC-1",
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "codec": "h264",
+    "crf": 18,
+    "audioCodec": "aac",
+    "audioBitrate": "192k",
+    "audioSampleRate": 48000,
+    "audioChannels": 2
+  },
+  "palette": {
+    "canvasLight": "#F4F6F9",
+    "blueprintGrid": "#E2E8F0",
+    "blueprintGridSizePx": 48,
+    "navyDark": "#0B132B",
+    "navyHeader": "#1E293B",
+    "studio3dBg": "#08101E",
+    "hudGlass": "rgba(11, 20, 38, 0.86)",
+    "hudBorder": "rgba(56, 189, 248, 0.35)",
+    "safetyOrange": "#F97316",
+    "steelBlue": "#0284C7",
+    "cyanRim": "#38BDF8",
+    "passEmerald": "#10B981",
+    "warnAmber": "#F59E0B",
+    "dangerRed": "#EF4444",
+    "textPrimary": "#0F172A",
+    "textMuted": "#475569",
+    "textOnDark": "#F8FAFC"
+  },
+  "typography": {
+    "thaiBody": {
+      "family": "Noto Sans Thai",
+      "regular": "assets/fonts/NotoSansThai-Regular.ttf",
+      "bold": "assets/fonts/NotoSansThai-Regular.ttf",
+      "variableWeightRange": "100 900",
+      "lineHeight": 1.45,
+      "paddingTopPx": 4,
+      "paddingBottomPx": 4,
+      "notes": "Variable TTF supports weights 100-900. Always set lineHeight >= 1.45 and vertical padding >= 4px to prevent Thai above/below vowel clipping (สระลอย/สระขาด)."
+    },
+    "technicalMono": {
+      "family": "JetBrains Mono",
+      "regular": "assets/fonts/JetBrainsMono-Regular.ttf",
+      "bold": "assets/fonts/JetBrainsMono-Bold.ttf",
+      "usage": "Document codes, pipe specs (36\"x150#), tolerances (<= 1.5 mm, <= 0.8 mm), timestamps."
+    }
+  },
+  "audio": {
+    "profile": "Clean Industrial Training Mix",
+    "ttsModel": "gemini-3.8-flash-tts",
+    "defaultVoice": "Kore",
+    "altVoices": ["Sulafat", "Charon", "Puck"],
+    "targetLufs": -16.0,
+    "lufsTolerance": 0.5,
+    "maxTruePeakDbtp": -1.5,
+    "maxClippedSamples": 0,
+    "bgmDuckingDb": {
+      "min": -32,
+      "max": -28
+    },
+    "sfxEvents": [
+      "scene_transition_soft_whoosh",
+      "checklist_item_tick",
+      "warning_mismatch_chime",
+      "inspection_passed_stamp"
+    ]
+  },
+  "safeZones": {
+    "titleMarginPx": 64,
+    "lowerThirdBottomPx": 48,
+    "hudRightColumnWidthPx": 560
+  }
+}
