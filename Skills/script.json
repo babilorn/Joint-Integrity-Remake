@@ -1,0 +1,45 @@
+{
+  "title": "Joint Integrity Part 1/4 — Remake Pilot (12:25–14:51)",
+  "voice": "th-TH-PremwadeeNeural",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "id": "scene1_intro",
+      "title": "เอกสารที่จำเป็น & Flange Alignment",
+      "narration": "ขั้นตอนก่อนการประกอบหน้าแปลน เอกสารที่จำเป็น และเกณฑ์การตรวจสอบ Flange Alignment ตามมาตรฐาน ASME PCC-1 ค่ะ",
+      "subtitle": "เอกสารที่จำเป็น และเกณฑ์ตรวจสอบ Flange Alignment (ASME PCC-1)"
+    },
+    {
+      "id": "scene2_isolation_blind",
+      "title": "1. Isolation Blind List",
+      "narration": "เอกสารที่จำเป็นจะต้องเตรียมมีดังนี้ค่ะ หนึ่ง Isolation Blind List เพื่อตรวจสอบความถูกต้องของตำแหน่ง จำนวนหน้าแปลนทั้งหมด รวมถึงขนาดและ Class Rating ของ Flange Joint ที่เราจะทำการประกอบค่ะ",
+      "subtitle": "1. Isolation Blind List — ตรวจสอบตำแหน่ง จำนวน ขนาด และ Class Rating ของหน้าแปลน"
+    },
+    {
+      "id": "scene3_iso_drawing",
+      "title": "2. Piping Isometric Drawing",
+      "narration": "สอง Isometric Drawing หรือ ISO Drawing เพื่อตรวจสอบความถูกต้องของข้อมูลขนาดหน้าแปลน และ Class Rating ว่าตรงกันกับ Isolation Blind List และตรงกับหน้างานจริงหรือไม่ หากข้อมูลไม่ตรงกัน ให้แจ้งกับ Job Owner ทันที เพื่อทำการยืนยันและแก้ไขให้ถูกต้องค่ะ",
+      "subtitle": "2. ISO Drawing — เทียบขนาดและ Class Rating กับ Isolation Blind List และหน้างานจริง (หากไม่ตรง แจ้ง Job Owner)"
+    },
+    {
+      "id": "scene4_check_sheet",
+      "title": "3. Flange Assembly Check Sheet",
+      "narration": "สาม Flange Assembly Check Sheet และเกณฑ์การตรวจสอบ เพื่อลงข้อมูลค่าจริงที่ได้จากการประกอบหน้าแปลน และตรวจสอบค่า Flange Alignment ค่ะ สำหรับ Joint Checker หรือผู้ที่ได้รับแต่งตั้งให้ลงข้อมูลจริง จะมีวิธีการและจุดสังเกตตามมาตรฐาน ASME PCC-1 ดังนี้ค่ะ",
+      "subtitle": "3. Flange Assembly Check Sheet — บันทึกค่าจริงและตรวจสอบ Flange Alignment ตาม ASME PCC-1"
+    },
+    {
+      "id": "scene5_centerline",
+      "title": "Joint Checker Trick Point — Centerline High/Low",
+      "narration": "จากตัวอย่าง Flange Inspection Sheet ที่ใช้ในงาน Turnaround ในหัวข้อที่ 1 Position and Flange Alignment จุดแรกคือค่า Centerline High-Low ยอมให้หน้าแปลนเยื้องกันได้ไม่เกิน 1.5 มิลลิเมตร โดยวัดที่ 4 มุมของขอบ OD หน้าแปลน ทำมุม 90 องศา และยึดค่าที่มากที่สุดค่ะ เช่น หากวัดทั้ง 4 มุมแล้วได้ค่าสูงสุด 0.5 มิลลิเมตร ก็ให้ลงข้อมูล 0.5 มิลลิเมตร ที่ช่อง Centerline ค่ะ",
+      "subtitle": "Centerline High/Low ≤ 1.5 mm — วัด 4 มุมรอบขอบ OD (ห่าง 90°) ยึดค่าสูงสุด (ตัวอย่าง: 0.5 mm)"
+    },
+    {
+      "id": "scene6_parallelism",
+      "title": "Joint Checker Trick Point — Parallelism",
+      "narration": "จุดที่สองคือค่า Parallelism หรือค่าความขนาน ยอมให้ระยะช่องว่างที่กว้างที่สุดและแคบที่สุดของหน้าแปลนสองฝั่งตรงข้ามกัน ต่างกันได้ไม่เกิน 0.8 มิลลิเมตรค่ะ เช่น หากวัดค่าฝั่งตรงข้ามที่ขอบ OD หน้าแปลนแล้วได้ผลต่าง 0 มิลลิเมตร ก็ให้ลงข้อมูล 0 มิลลิเมตร ที่ช่อง Parallelism เป็นอันผ่านเกณฑ์การตรวจสอบค่ะ",
+      "subtitle": "Parallelism ≤ 0.8 mm — ผลต่างช่องว่างกว้างสุดและแคบสุดฝั่งตรงข้ามไม่เกิน 0.8 mm (ตัวอย่าง: 0 mm → Passed)"
+    }
+  ]
+}
