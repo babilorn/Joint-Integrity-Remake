@@ -1,0 +1,79 @@
+{
+  "s02_case_study": {
+    "case1": 12.1,
+    "case2": 22.2
+  },
+  "s03_roadmap_roles": {
+    "step1": 4.9,
+    "step2": 6.8,
+    "step3": 9.9,
+    "step4": 12.1,
+    "roles": 16.5,
+    "topics": 23.3
+  },
+  "s04_standards": {
+    "b165": 6.5,
+    "b1647": 15.6,
+    "series_ab": 22.3
+  },
+  "s05_flange_types": {
+    "wn": 3.3,
+    "so": 12.6,
+    "sw": 18.2,
+    "th": 21.6,
+    "bl": 27.2
+  },
+  "s06_flange_faces": {
+    "rf": 5.3,
+    "ff": 19.3,
+    "rtj": 24.1
+  },
+  "s07_flange_code": {
+    "t0": 18.2,
+    "t1": 19.8,
+    "t2": 21.1,
+    "t3": 25.1,
+    "t4": 27.2,
+    "t5": 29.8,
+    "t6": 32.2
+  },
+  "s08_alignment_overview": {
+    "p1": 12.1,
+    "p2": 17.0,
+    "p3": 22.8,
+    "p4": 28.5
+  },
+  "s09_two_hole": {
+    "align_start": 13.0,
+    "align_done": 18.8
+  },
+  "s10_flange_gap": {
+    "close_start": 9.4,
+    "close_done": 16.6
+  },
+  "s11_surface_cleaning": {
+    "damage": 17.7
+  },
+  "s12_roughness_table": {
+    "soft": 6.8,
+    "metal": 21.1,
+    "defect": 30.0
+  },
+  "s14_iso_drawing": {
+    "explode": 6.0,
+    "job_owner": 13.7
+  },
+  "s15_check_sheet": {
+    "check_sheet": 1.2,
+    "alignment_focus": 8.7
+  },
+  "s16_centerline": {
+    "four_angles": 23.3,
+    "val_05": 25.5
+  },
+  "s17_parallelism": {
+    "align_start": 11.0,
+    "val_00": 18.7,
+    "passed": 25.1
+  }
+}

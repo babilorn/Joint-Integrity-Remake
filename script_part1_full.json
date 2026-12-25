@@ -1,0 +1,133 @@
+{
+  "title": "Joint Integrity Part 1/4 — Good Practice for Flange Assembly (Full Hybrid 2D+3D)",
+  "voice": "Charon",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "id": "s01_intro",
+      "chapter": 1,
+      "title": "Good Practice for Flange Assembly",
+      "narration": "สวัสดีครับ ยินดีต้อนรับเข้าสู่หลักสูตร Joint Integrity Part 1 เรื่อง Good Practice for Flange Assembly แนวปฏิบัติที่ดีในการประกอบหน้าแปลนตามมาตรฐาน ASME PCC-1 เพื่อให้ทุกจุดต่อในโรงงานของเราปลอดภัยและปราศจากการรั่วไหลครับ",
+      "subtitle": "Joint Integrity Part 1/4 — Good Practice for Flange Assembly (ASME PCC-1)"
+    },
+    {
+      "id": "s02_case_study",
+      "chapter": 1,
+      "title": "บทเรียนราคาแพงจาก Flange Leak",
+      "narration": "ทำไมการประกอบหน้าแปลนจึงสำคัญมาก หากประกอบไม่ได้คุณภาพหรือตรวจสอบไม่รอบคอบ อาจเกิดการรั่วไหลของสารไฮโดรคาร์บอนจนต้องหยุดเดินเครื่องฉุกเฉินครับ จากบทเรียนจริง เคส Heat Exchanger E-1606 เอทิลีนรั่วที่ความดัน 25 กิโลกรัมต่อตารางเซนติเมตร สร้างความสูญเสียโอกาสกว่า 5.7 ล้านบาท และเคส GC4TA2019 ท่อขนาด 4 นิ้วรั่ว 226 กิโลกรัม ระดับ LOPC Tier 2 สูญเสียกว่า 3.5 ล้านบาทครับ",
+      "subtitle": "Case Study: E-1606 สูญเสีย 5.71 ล้านบาท (25 kg/cm²) | GC4TA2019 รั่ว 226 kg LOPC Tier 2 (3.5 ล้านบาท)"
+    },
+    {
+      "id": "s03_roadmap_roles",
+      "chapter": 1,
+      "title": "Roadmap สู่ Zero Leak & บทบาท 3 ตำแหน่งหลัก",
+      "narration": "เพื่อป้องกันไม่ให้เกิดเหตุซ้ำ เราจึงวางแนวทาง 4 ขั้นตอน เริ่มจาก Up Skill พัฒนาทักษะ ลดความผิดพลาดในการประกอบ เสริมระบบ Flange Assurance เพื่อมุ่งสู่เป้าหมาย Zero Leak ครับ โดยมีผู้รับผิดชอบหลัก 3 ตำแหน่ง ได้แก่ Contractor Flange Assembly, Contractor QA/QC และ Joint Checker ครอบคลุม 5 หัวข้อหลักคือ Alignment, Gasket, Fasteners, Tightening และ Check Sheet ครับ",
+      "subtitle": "Zero Leak Roadmap: UP Skill → Reduce Fail → Strengthen Assurance → Zero Leak (3 บทบาท / 5 หัวข้อหลัก)"
+    },
+    {
+      "id": "s04_standards",
+      "chapter": 2,
+      "title": "มาตรฐาน ASME B16.5 & ASME B16.47",
+      "narration": "เข้าสู่เรื่องมาตรฐานหน้าแปลนครับ ในโรงงานอุตสาหกรรมมีมาตรฐานหลัก 2 เล่ม คือ ASME B16.5 สำหรับหน้าแปลนขนาดครึ่งนิ้วถึง 24 นิ้ว รองรับ Class 150 ถึง 2500 และ ASME B16.47 สำหรับหน้าแปลนขนาดใหญ่ 26 นิ้วถึง 60 นิ้ว ซึ่งแบ่งเป็น Series A ที่มีขนาดหนา แข็งแรง รูโบลต์น้อยกว่าแต่ใหญ่ กับ Series B ที่มีจำนวนรูโบลต์มากกว่าแต่ขนาดโบลต์เล็กกว่าครับ",
+      "subtitle": "ASME B16.5 (NPS ½\"–24\", Class 150–2500) vs ASME B16.47 (NPS 26\"–60\", Series A vs Series B)"
+    },
+    {
+      "id": "s05_flange_types",
+      "chapter": 2,
+      "title": "5 ชนิดของหน้าแปลน (Flange Types)",
+      "narration": "ชนิดของหน้าแปลนที่พบได้บ่อยมี 5 แบบครับ แบบแรกคือ Welding Neck หรือ WN แข็งแรงทนความดันและอุณหภูมิสูง นิยมใช้มากที่สุดในสายการผลิต แบบที่สอง Slip-On สวมเข้ากับท่อแล้วเชื่อมด้านในและด้านนอก แบบที่สาม Socket Weld สำหรับท่อขนาดเล็ก แบบที่สี่ Threaded แบบเกลียวใช้ในระบบ Utility ความดันต่ำ และแบบที่ห้า Blind Flange แผ่นตันใช้ปิดปลายท่อครับ",
+      "subtitle": "5 Flange Types: Weld Neck (WN) • Slip-On (SO) • Socket Weld (SW) • Threaded • Blind (BL)"
+    },
+    {
+      "id": "s06_flange_faces",
+      "chapter": 2,
+      "title": "3 ชนิดหน้าสัมผัส (Flange Face Types)",
+      "narration": "ถัดมาคือลักษณะหน้าสัมผัสหรือ Flange Face มี 3 แบบหลักครับ แบบแรก Raised Face หรือ RF มีขอบนูนขึ้น 1.5 มิลลิเมตรสำหรับ Class 150 และ 300 และนูน 6.35 มิลลิเมตรสำหรับ Class 600 ขึ้นไป แบบที่สอง Flat Face หรือ FF หน้าเรียบเต็มแผ่น และแบบที่สาม Ring Type Joint หรือ RTJ มีร่องสำหรับวางแหวนปะเก็นโลหะ เหมาะกับงานความดันและอุณหภูมิสูงมากครับ",
+      "subtitle": "3 Flange Faces: Raised Face (RF: 1.5 mm / 6.35 mm) • Flat Face (FF) • Ring Type Joint (RTJ)"
+    },
+    {
+      "id": "s07_flange_code",
+      "chapter": 2,
+      "title": "วิธีอ่าน Code บนขอบหน้าแปลน",
+      "narration": "ก่อนประกอบต้องอ่านรหัสที่ตอกบนขอบหน้าแปลนให้เป็นครับ จากตัวอย่าง 10 นิ้ว WN RTJ 900 XS B16.5 B584 เกรด NO6625 Annealed เรียงจากซ้ายไปขวาคือ ตราผู้ผลิต ขนาดหน้าแปลน 10 นิ้ว ชนิดหน้าแปลนและหน้าสัมผัส WN RTJ ระดับความดัน Class 900 ความหนาท่อ XS มาตรฐาน ASME B16.5 และสเปกวัสดุพร้อม Heat Number ครับ",
+      "subtitle": "Flange Rim Code: 10\" WN RTJ 900 XS B16.5 B584 Gr.NO6625 ANNEALED"
+    },
+    {
+      "id": "s08_alignment_overview",
+      "chapter": 3,
+      "title": "ASME PCC-1 Appendix E — 4 เกณฑ์การตั้งแนวหน้าแปลน",
+      "narration": "หัวใจสำคัญของการป้องกันการรั่วคือ Flange Alignment ตามมาตรฐาน ASME PCC-1 Appendix E ซึ่งกำหนดเกณฑ์ตรวจสอบหลัก 4 หัวข้อครับ ได้แก่ หนึ่ง Centerline High-Low เยื้องกันไม่เกิน 1.5 มิลลิเมตร สอง Parallelism ความขนานต่างกันไม่เกิน 0.8 มิลลิเมตร สาม Rotational Two-Hole รูโบลต์เยื้องไม่เกิน 3 มิลลิเมตร และสี่ Flange Gap ช่องว่างไม่เกิน 3 มิลลิเมตรครับ",
+      "subtitle": "ASME PCC-1 Appendix E: Centerline ≤ 1.5 mm | Parallelism ≤ 0.8 mm | Two-Hole ≤ 3 mm | Gap ≤ 3 mm"
+    },
+    {
+      "id": "s09_two_hole",
+      "chapter": 3,
+      "title": "Rotational Two-Hole Alignment (≤ 3 mm)",
+      "narration": "ในจุดที่สาม Rotational Two-Hole Alignment คือการตรวจสอบว่ารูโบลต์ของหน้าแปลนทั้งสองฝั่งตรงแนวกันหรือไม่ ตามมาตรฐาน ASME PCC-1 ยอมให้รูโบลต์เยื้องแนวหมุนได้ไม่เกิน 3 มิลลิเมตร โดยตรวจสอบจากขอบรูโบลต์ด้วยฉากเหล็ก เพื่อให้สามารถสอดสตัดโบลต์เข้าไปได้อย่างอิสระโดยไม่ฝืนเกลียวครับ",
+      "subtitle": "Rotational Two-Hole Alignment ≤ 3 mm — ตรวจสอบแนวรูโบลต์ด้วยฉากเหล็ก สอดโบลต์ได้ไม่ฝืนเกลียว"
+    },
+    {
+      "id": "s10_flange_gap",
+      "chapter": 3,
+      "title": "Excessive Spacing / Flange Gap (≤ 3 mm)",
+      "narration": "และจุดที่สี่ Excessive Spacing หรือ Flange Gap คือระยะช่องว่างระหว่างหน้าแปลนทั้งสองฝั่งขณะวางปะเก็นต้องไม่เกิน 3 มิลลิเมตรครับ หากช่องว่างกว้างเกินไปจะต้องออกแรงดึงท่อด้วยโบลต์มากเกินจำเป็น ทำให้แรงบีบอัดบนปะเก็นไม่สม่ำเสมอและเสี่ยงรั่วเมื่อเดินเครื่องครับ",
+      "subtitle": "Excessive Spacing / Gap ≤ 3 mm — ป้องกันแรงดึงท่อเกินจำเป็น ให้ปะเก็นบีบอัดสม่ำเสมอ"
+    },
+    {
+      "id": "s11_surface_cleaning",
+      "chapter": 4,
+      "title": "การทำความสะอาดผิวหน้าแปลน & Fingernail Test",
+      "narration": "ก่อนวางปะเก็นต้องตรวจผิวหน้าแปลนให้สะอาด ไม่มีคราบปะเก็นเก่า สนิม หรือรอยหลุมครับ สำหรับหน้าแปลนสแตนเลสต้องใช้แปรงลวดสแตนเลสเท่านั้น หากใช้สารเคมีต้องแจ้ง Job Owner ก่อน และห้ามขัดหรือเจียรเฉพาะจุดเด็ดขาด เทคนิคง่ายๆ หน้างานคือ Fingernail Test ลองใช้เล็บลูบผ่านรอยขีด หากเล็บสะดุดถือว่าไม่ผ่าน ให้แจ้ง Job Owner ทันทีครับ",
+      "subtitle": "Cleaning & Fingernail Test — แปรงสแตนเลสเท่านั้น • ห้ามเจียรเฉพาะจุด • เล็บสะดุด = ไม่ผ่าน แจ้ง Job Owner"
+    },
+    {
+      "id": "s12_roughness_table",
+      "chapter": 4,
+      "title": "ค่าความหยาบผิวหน้าแปลน (ASME PCC-1 Table 1)",
+      "narration": "ค่าความหยาบผิวหน้าแปลนตาม ASME PCC-1 Table 1 ต้องสัมพันธ์กับชนิดปะเก็นครับ สำหรับ Spiral Wound Gasket, PTFE, Graphite และปะเก็นชนิดอ่อน กำหนดค่าความหยาบ Ra อยู่ที่ 125 ถึง 250 ไมโครนิ้ว หรือ 3.2 ถึง 6.4 ไมโครเมตร ส่วนปะเก็น Metal Jacketed และ Solid Metal ต้องการผิวเรียบกว่าที่ 63 ไมโครนิ้ว หรือ 1.6 ไมโครเมตร หากพบรอยหลุมหรือรอยขีดลึกเกินเกณฑ์ ต้องส่งแก้ไขตามคำแนะนำของ Inspector ก่อนใช้งานครับ",
+      "subtitle": "ASME PCC-1 Table 1: Spiral Wound / Soft = 125–250 µin (3.2–6.4 µm) | Solid Metal = 63 µin (1.6 µm)"
+    },
+    {
+      "id": "s13_isolation_blind",
+      "chapter": 5,
+      "reuseCharon": "scene2_isolation_blind.mp3",
+      "title": "1. Isolation Blind List",
+      "narration": "เอกสารที่จำเป็นจะต้องเตรียมมีดังนี้ครับ หนึ่ง Isolation Blind List เพื่อตรวจสอบความถูกต้องของตำแหน่ง จำนวนหน้าแปลนทั้งหมด รวมถึงขนาดและ Class Rating ของ Flange Joint ที่เราจะทำการประกอบครับ",
+      "subtitle": "1. Isolation Blind List — ตรวจสอบตำแหน่ง จำนวน ขนาด และ Class Rating ของหน้าแปลน"
+    },
+    {
+      "id": "s14_iso_drawing",
+      "chapter": 5,
+      "reuseCharon": "scene3_iso_drawing.mp3",
+      "title": "2. Piping Isometric Drawing",
+      "narration": "สอง Isometric Drawing หรือ ISO Drawing เพื่อตรวจสอบความถูกต้องของข้อมูลขนาดหน้าแปลน และ Class Rating ว่าตรงกันกับ Isolation Blind List และตรงกับหน้างานจริงหรือไม่ หากข้อมูลไม่ตรงกัน ให้แจ้งกับ Job Owner ทันที เพื่อทำการยืนยันและแก้ไขให้ถูกต้องครับ",
+      "subtitle": "2. ISO Drawing — เทียบขนาดและ Class Rating กับ Isolation Blind List และหน้างานจริง (หากไม่ตรง แจ้ง Job Owner)"
+    },
+    {
+      "id": "s15_check_sheet",
+      "chapter": 5,
+      "reuseCharon": "scene4_check_sheet.mp3",
+      "title": "3. Flange Assembly Check Sheet",
+      "narration": "สาม Flange Assembly Check Sheet และเกณฑ์การตรวจสอบ เพื่อลงข้อมูลค่าจริงที่ได้จากการประกอบหน้าแปลน และตรวจสอบค่า Flange Alignment ครับ สำหรับ Joint Checker หรือผู้ที่ได้รับแต่งตั้งให้ลงข้อมูลจริง จะมีวิธีการและจุดสังเกตตามมาตรฐาน ASME PCC-1 ดังนี้ครับ",
+      "subtitle": "3. Flange Assembly Check Sheet — บันทึกค่าจริงและตรวจสอบ Flange Alignment ตาม ASME PCC-1"
+    },
+    {
+      "id": "s16_centerline",
+      "chapter": 5,
+      "reuseCharon": "scene5_centerline.mp3",
+      "title": "Joint Checker Trick Point — Centerline High/Low",
+      "narration": "จากตัวอย่าง Flange Inspection Sheet ที่ใช้ในงาน Turnaround ในหัวข้อที่ 1 Position and Flange Alignment จุดแรกคือค่า Centerline High-Low ยอมให้หน้าแปลนเยื้องกันได้ไม่เกิน 1.5 มิลลิเมตร โดยวัดที่ 4 มุมของขอบ OD หน้าแปลน ทำมุม 90 องศา และยึดค่าที่มากที่สุดครับ เช่น หากวัดทั้ง 4 มุมแล้วได้ค่าสูงสุด 0.5 มิลลิเมตร ก็ให้ลงข้อมูล 0.5 มิลลิเมตร ที่ช่อง Centerline ครับ",
+      "subtitle": "Centerline High/Low ≤ 1.5 mm — วัด 4 มุมรอบขอบ OD (ห่าง 90°) ยึดค่าสูงสุด (ตัวอย่าง: 0.5 mm)"
+    },
+    {
+      "id": "s17_parallelism",
+      "chapter": 5,
+      "reuseCharon": "scene6_parallelism.mp3",
+      "title": "Joint Checker Trick Point — Parallelism",
+      "narration": "จุดที่สองคือค่า Parallelism หรือค่าความขนาน ยอมให้ระยะช่องว่างที่กว้างที่สุดและแคบที่สุดของหน้าแปลนสองฝั่งตรงข้ามกัน ต่างกันได้ไม่เกิน 0.8 มิลลิเมตรครับ เช่น หากวัดค่าฝั่งตรงข้ามที่ขอบ OD หน้าแปลนแล้วได้ผลต่าง 0 มิลลิเมตร ก็ให้ลงข้อมูล 0 มิลลิเมตร ที่ช่อง Parallelism เป็นอันผ่านเกณฑ์การตรวจสอบครับ",
+      "subtitle": "Parallelism ≤ 0.8 mm — ผลต่างช่องว่างกว้างสุดและแคบสุดฝั่งตรงข้ามไม่เกิน 0.8 mm (ตัวอย่าง: 0 mm → Passed)"
+    }
+  ]
+}

@@ -3,10 +3,15 @@
 *.mov
 *.mkv
 *.wav
+out/
+node_modules/
+assets/audio/
+public/audio/
 audio_gemini/raw/
 audio_gemini_*/raw/
 audio_gemini_*/tight/
 audio_gemini_*/synced/
+audio_full_charon/raw/
 
 # Secrets & environment files
 .env

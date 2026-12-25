@@ -1,0 +1,155 @@
+[
+  {
+    "id": "s01_intro",
+    "chapter": 1,
+    "title": "Good Practice for Flange Assembly",
+    "subtitle": "Joint Integrity Part 1/4 — Good Practice for Flange Assembly (ASME PCC-1)",
+    "audioFile": "audio_full/s01_intro.mp3",
+    "audioDurationSec": 17.209,
+    "durationInFrames": 552
+  },
+  {
+    "id": "s02_case_study",
+    "chapter": 1,
+    "title": "บทเรียนราคาแพงจาก Flange Leak",
+    "subtitle": "Case Study: E-1606 สูญเสีย 5.71 ล้านบาท (25 kg/cm²) | GC4TA2019 รั่ว 226 kg LOPC Tier 2 (3.5 ล้านบาท)",
+    "audioFile": "audio_full/s02_case_study.mp3",
+    "audioDurationSec": 33.147,
+    "durationInFrames": 1030
+  },
+  {
+    "id": "s03_roadmap_roles",
+    "chapter": 1,
+    "title": "Roadmap สู่ Zero Leak & บทบาท 3 ตำแหน่งหลัก",
+    "subtitle": "Zero Leak Roadmap: UP Skill → Reduce Fail → Strengthen Assurance → Zero Leak (3 บทบาท / 5 หัวข้อหลัก)",
+    "audioFile": "audio_full/s03_roadmap_roles.mp3",
+    "audioDurationSec": 28.478,
+    "durationInFrames": 890
+  },
+  {
+    "id": "s04_standards",
+    "chapter": 2,
+    "title": "มาตรฐาน ASME B16.5 & ASME B16.47",
+    "subtitle": "ASME B16.5 (NPS ½\"–24\", Class 150–2500) vs ASME B16.47 (NPS 26\"–60\", Series A vs Series B)",
+    "audioFile": "audio_full/s04_standards.mp3",
+    "audioDurationSec": 31.843,
+    "durationInFrames": 991
+  },
+  {
+    "id": "s05_flange_types",
+    "chapter": 2,
+    "title": "5 ชนิดของหน้าแปลน (Flange Types)",
+    "subtitle": "5 Flange Types: Weld Neck (WN) • Slip-On (SO) • Socket Weld (SW) • Threaded • Blind (BL)",
+    "audioFile": "audio_full/s05_flange_types.mp3",
+    "audioDurationSec": 30.46,
+    "durationInFrames": 950
+  },
+  {
+    "id": "s06_flange_faces",
+    "chapter": 2,
+    "title": "3 ชนิดหน้าสัมผัส (Flange Face Types)",
+    "subtitle": "3 Flange Faces: Raised Face (RF: 1.5 mm / 6.35 mm) • Flat Face (FF) • Ring Type Joint (RTJ)",
+    "audioFile": "audio_full/s06_flange_faces.mp3",
+    "audioDurationSec": 33.085,
+    "durationInFrames": 1029
+  },
+  {
+    "id": "s07_flange_code",
+    "chapter": 2,
+    "title": "วิธีอ่าน Code บนขอบหน้าแปลน",
+    "subtitle": "Flange Rim Code: 10\" WN RTJ 900 XS B16.5 B584 Gr.NO6625 ANNEALED",
+    "audioFile": "audio_full/s07_flange_code.mp3",
+    "audioDurationSec": 33.994,
+    "durationInFrames": 1056
+  },
+  {
+    "id": "s08_alignment_overview",
+    "chapter": 3,
+    "title": "ASME PCC-1 Appendix E — 4 เกณฑ์การตั้งแนวหน้าแปลน",
+    "subtitle": "ASME PCC-1 Appendix E: Centerline ≤ 1.5 mm | Parallelism ≤ 0.8 mm | Two-Hole ≤ 3 mm | Gap ≤ 3 mm",
+    "audioFile": "audio_full/s08_alignment_overview.mp3",
+    "audioDurationSec": 31.74,
+    "durationInFrames": 988
+  },
+  {
+    "id": "s09_two_hole",
+    "chapter": 3,
+    "title": "Rotational Two-Hole Alignment (≤ 3 mm)",
+    "subtitle": "Rotational Two-Hole Alignment ≤ 3 mm — ตรวจสอบแนวรูโบลต์ด้วยฉากเหล็ก สอดโบลต์ได้ไม่ฝืนเกลียว",
+    "audioFile": "audio_full/s09_two_hole.mp3",
+    "audioDurationSec": 22.38,
+    "durationInFrames": 707
+  },
+  {
+    "id": "s10_flange_gap",
+    "chapter": 3,
+    "title": "Excessive Spacing / Flange Gap (≤ 3 mm)",
+    "subtitle": "Excessive Spacing / Gap ≤ 3 mm — ป้องกันแรงดึงท่อเกินจำเป็น ให้ปะเก็นบีบอัดสม่ำเสมอ",
+    "audioFile": "audio_full/s10_flange_gap.mp3",
+    "audioDurationSec": 20.652,
+    "durationInFrames": 656
+  },
+  {
+    "id": "s11_surface_cleaning",
+    "chapter": 4,
+    "title": "การทำความสะอาดผิวหน้าแปลน & Fingernail Test",
+    "subtitle": "Cleaning & Fingernail Test — แปรงสแตนเลสเท่านั้น • ห้ามเจียรเฉพาะจุด • เล็บสะดุด = ไม่ผ่าน แจ้ง Job Owner",
+    "audioFile": "audio_full/s11_surface_cleaning.mp3",
+    "audioDurationSec": 26.742,
+    "durationInFrames": 838
+  },
+  {
+    "id": "s12_roughness_table",
+    "chapter": 4,
+    "title": "ค่าความหยาบผิวหน้าแปลน (ASME PCC-1 Table 1)",
+    "subtitle": "ASME PCC-1 Table 1: Spiral Wound / Soft = 125–250 µin (3.2–6.4 µm) | Solid Metal = 63 µin (1.6 µm)",
+    "audioFile": "audio_full/s12_roughness_table.mp3",
+    "audioDurationSec": 35.828,
+    "durationInFrames": 1111
+  },
+  {
+    "id": "s13_isolation_blind",
+    "chapter": 5,
+    "title": "1. Isolation Blind List",
+    "subtitle": "1. Isolation Blind List — ตรวจสอบตำแหน่ง จำนวน ขนาด และ Class Rating ของหน้าแปลน",
+    "audioFile": "audio_full/s13_isolation_blind.mp3",
+    "audioDurationSec": 14.115,
+    "durationInFrames": 459
+  },
+  {
+    "id": "s14_iso_drawing",
+    "chapter": 5,
+    "title": "2. Piping Isometric Drawing",
+    "subtitle": "2. ISO Drawing — เทียบขนาดและ Class Rating กับ Isolation Blind List และหน้างานจริง (หากไม่ตรง แจ้ง Job Owner)",
+    "audioFile": "audio_full/s14_iso_drawing.mp3",
+    "audioDurationSec": 19.653,
+    "durationInFrames": 626
+  },
+  {
+    "id": "s15_check_sheet",
+    "chapter": 5,
+    "title": "3. Flange Assembly Check Sheet",
+    "subtitle": "3. Flange Assembly Check Sheet — บันทึกค่าจริงและตรวจสอบ Flange Alignment ตาม ASME PCC-1",
+    "audioFile": "audio_full/s15_check_sheet.mp3",
+    "audioDurationSec": 20.278,
+    "durationInFrames": 644
+  },
+  {
+    "id": "s16_centerline",
+    "chapter": 5,
+    "title": "Joint Checker Trick Point — Centerline High/Low",
+    "subtitle": "Centerline High/Low ≤ 1.5 mm — วัด 4 มุมรอบขอบ OD (ห่าง 90°) ยึดค่าสูงสุด (ตัวอย่าง: 0.5 mm)",
+    "audioFile": "audio_full/s16_centerline.mp3",
+    "audioDurationSec": 30.632,
+    "durationInFrames": 955
+  },
+  {
+    "id": "s17_parallelism",
+    "chapter": 5,
+    "title": "Joint Checker Trick Point — Parallelism",
+    "subtitle": "Parallelism ≤ 0.8 mm — ผลต่างช่องว่างกว้างสุดและแคบสุดฝั่งตรงข้ามไม่เกิน 0.8 mm (ตัวอย่าง: 0 mm → Passed)",
+    "audioFile": "audio_full/s17_parallelism.mp3",
+    "audioDurationSec": 26.657,
+    "durationInFrames": 854
+  }
+]
