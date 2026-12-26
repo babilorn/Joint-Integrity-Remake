@@ -1,0 +1,102 @@
+[
+  {
+    "id": "p3_s01_intro",
+    "chapter": 1,
+    "title": "Bolting & Nut — Standard Fastener Identification",
+    "subtitle": "Joint Integrity Part 3/4 — Bolting & Nut Identification & ASTM Stamping (ASME PCC-1)",
+    "audioFile": "audio_part3/p3_s01_intro.mp3",
+    "audioDurationSec": 24.246,
+    "durationInFrames": 750,
+    "engine": "gemini-3.8-flash-tts"
+  },
+  {
+    "id": "p3_s02_astm_codes",
+    "chapter": 1,
+    "title": "รหัสวัสดุ ASTM A193 / A194 และสมบัติทางกล",
+    "subtitle": "ASTM A193/A194: B7/2H • B7M/2HM (Sour) • B8/8 (304) • B8M/8M (316) • B16 (High Temp)",
+    "audioFile": "audio_part3/p3_s02_astm_codes.mp3",
+    "audioDurationSec": 40.051,
+    "durationInFrames": 1224,
+    "engine": "gemini-3.8-flash-tts"
+  },
+  {
+    "id": "p3_s03_nut_orientation",
+    "chapter": 1,
+    "title": "การวางทิศทาง Hex Nut, Plain Area & Heavy Nut",
+    "subtitle": "Hex Nut Rule: หัน Mark-up ออก • หัน Flat Surface (Plain Area) เข้าเป็น Bearing Surface • ใช้ Heavy Nut เสมอ",
+    "audioFile": "audio_part3/p3_s03_nut_orientation.mp3",
+    "audioDurationSec": 32.406,
+    "durationInFrames": 995,
+    "engine": "gemini-3.8-flash-tts"
+  },
+  {
+    "id": "p3_s04_hookes_law",
+    "chapter": 2,
+    "title": "พฤติกรรม Stud Bolt ตามกฎของฮุก (Hooke's Law)",
+    "subtitle": "Hooke's Law: Elastic → Plastic (Yield) → Fracture | มาตรฐานอุตสาหกรรมคุม Torque ≤ 75% Yield",
+    "audioFile": "audio_part3/p3_s04_hookes_law.mp3",
+    "audioDurationSec": 32.357,
+    "durationInFrames": 993,
+    "engine": "gemini-3.8-flash-tts"
+  },
+  {
+    "id": "p3_s05_friction_lube",
+    "chapter": 2,
+    "title": "การสูญเสียจากแรงเสียดทาน & สารหล่อลื่น Anti-Seize",
+    "subtitle": "Dry Torque Loss: 50% Nut Face + 40% Thread = เหลือ Preload 10% | ใช้ Anti-Seize (ห้ามใน O₂ / EO / Cl₂)",
+    "audioFile": "audio_part3/p3_s05_friction_lube.mp3",
+    "audioDurationSec": 35.958,
+    "durationInFrames": 1101,
+    "engine": "gemini-3.8-flash-tts"
+  },
+  {
+    "id": "p3_s06_storage_condition",
+    "chapter": 3,
+    "title": "การจัดเก็บและการคัดแยกสภาพ Bolting & Nut",
+    "subtitle": "Good Storage & Inspection — เก็บแห้งแยกชุดชัดเจน • ห้ามใช้โบลต์สนิม/งอ/เกลียวล้ม (แจ้ง Job Owner เปลี่ยน)",
+    "audioFile": "audio_part3/p3_s06_storage_condition.mp3",
+    "audioDurationSec": 22.973,
+    "durationInFrames": 712,
+    "engine": "gemini-3.8-flash-tts"
+  },
+  {
+    "id": "p3_s07_bolt_engagement",
+    "chapter": 3,
+    "title": "การทำความสะอาดเกลียวและระยะยื่น (Bolt Engagement)",
+    "subtitle": "Bolt Engagement ≥ 1 เกลียวเต็มพ้นนัท • 3 เกลียวแรกรับ Stress สูงสุด • ห้ามโบลต์จมในนัทกันน้ำขัง",
+    "audioFile": "audio_part3/p3_s07_bolt_engagement.mp3",
+    "audioDurationSec": 25.035,
+    "durationInFrames": 774,
+    "engine": "gemini-3.8-flash-tts"
+  },
+  {
+    "id": "p3_s08_no_mixing",
+    "chapter": 3,
+    "title": "อันตรายจากการผสมเกรดและวัสดุ (No Mixing Rule)",
+    "subtitle": "ห้าม Mixing Grade & Material — เสี่ยง 1) Thermal Expansion Mismatch (รั่ว) 2) Galvanic Corrosion",
+    "audioFile": "audio_part3/p3_s08_no_mixing.mp3",
+    "audioDurationSec": 30.114,
+    "durationInFrames": 926,
+    "engine": "gemini-3.8-flash-tts"
+  },
+  {
+    "id": "p3_s09_documents",
+    "chapter": 4,
+    "title": "เอกสารจำเป็น 3 ชนิดสำหรับงาน Bolting & Tightening",
+    "subtitle": "3 เอกสารสำคัญ: 1) Plant Piping Spec • 2) ISO Drawing • 3) Flange Assembly Check Sheet (ASME PCC-1)",
+    "audioFile": "audio_part3/p3_s09_documents.mp3",
+    "audioDurationSec": 26.31,
+    "durationInFrames": 812,
+    "engine": "gemini-3.8-flash-tts"
+  },
+  {
+    "id": "p3_s10_joint_checker",
+    "chapter": 4,
+    "title": "6 จุดตรวจของ Joint Checker (Item 3 & 4 Inspection)",
+    "subtitle": "Joint Checker (Item 3 & 4): ตรวจครบ 6 จุด (Spec • No Mix • Size • ≥1 Thread • Condition • Torque) → ✓ PASSED",
+    "audioFile": "audio_part3/p3_s10_joint_checker.mp3",
+    "audioDurationSec": 36.468,
+    "durationInFrames": 1136,
+    "engine": "gemini-3.8-flash-tts"
+  }
+]

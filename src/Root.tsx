@@ -3,13 +3,16 @@ import { Composition } from 'remotion';
 import './style.css';
 import timings from './timings.json';
 import timingsFull from './timings_full.json';
+import timingsPart3 from './timings_part3.json';
 import { JointIntegrityPilot } from './JointIntegrityPilot';
 import { JointIntegrity3D } from './JointIntegrity3D';
 import { JointIntegrityHybrid } from './JointIntegrityHybrid';
 import { JointIntegrityPart1Full } from './JointIntegrityPart1Full';
+import { JointIntegrityPart3Full } from './JointIntegrityPart3Full';
 
 const totalFrames = timings.reduce((acc, s) => acc + s.durationInFrames, 0);
 const totalFullFrames = timingsFull.reduce((acc, s) => acc + s.durationInFrames, 0);
+const totalPart3Frames = timingsPart3.reduce((acc, s) => acc + s.durationInFrames, 0);
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -42,6 +45,14 @@ export const RemotionRoot: React.FC = () => {
         id="JointIntegrityPart1Full"
         component={JointIntegrityPart1Full}
         durationInFrames={totalFullFrames}
+        fps={30}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="JointIntegrityPart3Full"
+        component={JointIntegrityPart3Full}
+        durationInFrames={totalPart3Frames}
         fps={30}
         width={1920}
         height={1080}

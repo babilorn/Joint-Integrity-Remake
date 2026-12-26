@@ -1,0 +1,59 @@
+{
+  "p3_s01_intro": {
+    "stamping": 16.0
+  },
+  "p3_s02_astm_codes": {
+    "b7": 9.65,
+    "b7m": 14.55,
+    "b8": 19.95,
+    "strength": 27.5,
+    "hightemp": 33.85
+  },
+  "p3_s03_nut_orientation": {
+    "markup_out": 6.2,
+    "flat_in": 15.25,
+    "heavy_nut": 24.0,
+    "no_light": 30.0
+  },
+  "p3_s04_hookes_law": {
+    "elastic": 5.95,
+    "plastic": 13.85,
+    "fracture": 21.15,
+    "yield75": 27.45
+  },
+  "p3_s05_friction_lube": {
+    "preload10": 7.35,
+    "nut50": 14.25,
+    "thread40": 16.45,
+    "antiseize": 21.7,
+    "ban_service": 31.9
+  },
+  "p3_s06_storage_condition": {
+    "dry_box": 6.3,
+    "defects": 11.1,
+    "job_owner": 18.55
+  },
+  "p3_s07_bolt_engagement": {
+    "one_thread": 12.18,
+    "three_threads": 15.95,
+    "recessed": 18.32
+  },
+  "p3_s08_no_mixing": {
+    "risk1_thermal": 10.0,
+    "risk2_galvanic": 18.0
+  },
+  "p3_s09_documents": {
+    "doc1": 6.35,
+    "doc2": 10.95,
+    "doc3": 17.65
+  },
+  "p3_s10_joint_checker": {
+    "c1": 10.0,
+    "c2": 15.0,
+    "c3": 18.0,
+    "c4": 21.0,
+    "c5": 25.0,
+    "c6": 28.0,
+    "passed": 34.0
+  }
+}

@@ -12,6 +12,7 @@ audio_gemini_*/raw/
 audio_gemini_*/tight/
 audio_gemini_*/synced/
 audio_full_charon/raw/
+audio_part*_charon/raw/
 
 # Secrets & environment files
 .env
