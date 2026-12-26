@@ -1,0 +1,56 @@
+{
+  "p4_s01_intro": {
+    "part1_method": 15.2,
+    "part2_seq": 20.8
+  },
+  "p4_s02_clamping_force": {
+    "no_damage": 13.15,
+    "torque_method": 24.1,
+    "tension_method": 26.9,
+    "elongation_method": 30.3
+  },
+  "p4_s03_gcrp10_table": {
+    "white": 7.4,
+    "yellow": 14.5,
+    "green": 22.6,
+    "blue": 29.8
+  },
+  "p4_s04_star_pattern": {
+    "b12": 13.7,
+    "b34": 17.8,
+    "b58": 20.85,
+    "even_crush": 25.8
+  },
+  "p4_s05_four_rounds": {
+    "r1_30": 5.0,
+    "r2_60": 11.0,
+    "r3_100": 15.0,
+    "r4_rot": 19.0,
+    "relaxation": 33.0
+  },
+  "p4_s06_field_steps": {
+    "s1_align": 7.0,
+    "s2_gasket": 10.0,
+    "s3_mark": 15.0,
+    "s4_hand": 22.0
+  },
+  "p4_s07_flange_gap_check": {
+    "four_pts": 10.3,
+    "eight_pts": 18.2
+  },
+  "p4_s08_docs_workflow": {
+    "doc1": 4.7,
+    "doc2": 9.6,
+    "doc3": 14.8,
+    "tier1": 23.0,
+    "tier2": 27.2,
+    "tier3": 31.1
+  },
+  "p4_s09_joint_checker_final": {
+    "t1_table": 5.0,
+    "t2_hammer": 12.0,
+    "t3_mirror": 19.0,
+    "t4_thread": 26.0,
+    "passed": 32.2
+  }
+}

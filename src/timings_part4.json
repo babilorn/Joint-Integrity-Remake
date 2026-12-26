@@ -1,0 +1,92 @@
+[
+  {
+    "id": "p4_s01_intro",
+    "chapter": 1,
+    "title": "Bolt Tightening — Methods, Torque Values & Sequences",
+    "subtitle": "Joint Integrity Part 4/4 — Bolt Tightening Methods (GCRP-10) & ASME PCC-1 Sequence",
+    "audioFile": "audio_part4/p4_s01_intro.mp3",
+    "audioDurationSec": 30.131,
+    "durationInFrames": 926,
+    "engine": "cached_wav"
+  },
+  {
+    "id": "p4_s02_clamping_force",
+    "chapter": 1,
+    "title": "แรงกดประทับที่มีคุณภาพ (Quality Clamping Force)",
+    "subtitle": "Quality Clamping Force — ชนะความดันภายใน ไม่รั่ว ไม่ทำปะเก็นเสียหาย (Torque • Tensioning • Elongation)",
+    "audioFile": "audio_part4/p4_s02_clamping_force.mp3",
+    "audioDurationSec": 31.93,
+    "durationInFrames": 980,
+    "engine": "gemini-3.8-flash-lite-tts"
+  },
+  {
+    "id": "p4_s03_gcrp10_table",
+    "chapter": 1,
+    "title": "เกณฑ์เลือกเครื่องมือขันโบลต์ 4 แถบสี (มาตรฐาน GCRP-10)",
+    "subtitle": "GCRP-10 Color Guide: ขาว (<200 ft-lb, <1\") • เหลือง (≥200 ft-lb, <1\") • เขียว (1\"–<2\") • ฟ้า (≥2\" / H₂ → Tensioning)",
+    "audioFile": "audio_part4/p4_s03_gcrp10_table.mp3",
+    "audioDurationSec": 37.99,
+    "durationInFrames": 1162,
+    "engine": "gemini-3.8-flash-lite-tts"
+  },
+  {
+    "id": "p4_s04_star_pattern",
+    "chapter": 2,
+    "title": "ลำดับการขันไขว้ (ASME PCC-1 Star Pattern)",
+    "subtitle": "ASME PCC-1 Star Pattern (8-Bolt): ขันไขว้ตรงข้าม 1→2 • 3→4 • 5→6 • 7→8 กดปะเก็นยุบตัวสม่ำเสมอ",
+    "audioFile": "audio_part4/p4_s04_star_pattern.mp3",
+    "audioDurationSec": 30.184,
+    "durationInFrames": 928,
+    "engine": "gemini-3.8-flash-lite-tts"
+  },
+  {
+    "id": "p4_s05_four_rounds",
+    "chapter": 2,
+    "title": "การขัน 4 รอบ & การปรับสมดุลแรงดึง (4-Round Tightening)",
+    "subtitle": "4-Round Tightening: 30% (Star) → 60% (Star) → 100% (Star) → รอบ 4: 100% วนตามเข็มจนนัทหยุดหมุน (Balance Load)",
+    "audioFile": "audio_part4/p4_s05_four_rounds.mp3",
+    "audioDurationSec": 39.347,
+    "durationInFrames": 1203,
+    "engine": "gemini-3.8-flash-lite-tts"
+  },
+  {
+    "id": "p4_s06_field_steps",
+    "chapter": 3,
+    "title": "แนวปฏิบัติหน้างานก่อนเริ่มขันทอร์ก (Pre-Torque Good Practice)",
+    "subtitle": "Pre-Torque Steps: 1) Alignment • 2) ใส่ปะเก็นตรงสเปก • 3) ทาสารหล่อลื่น & มาร์กเลขลำดับ • 4) Hand Tighten (≤20%)",
+    "audioFile": "audio_part4/p4_s06_field_steps.mp3",
+    "audioDurationSec": 31.29,
+    "durationInFrames": 961,
+    "engine": "gemini-3.8-flash-lite-tts"
+  },
+  {
+    "id": "p4_s07_flange_gap_check",
+    "chapter": 3,
+    "title": "การตรวจวัดช่องว่างรอบหน้าแปลน (4-Point & 8-Point Flange Gap Check)",
+    "subtitle": "Flange Gap Check ทุกรอบการขัน: ท่อน้อยกว่า 12\" วัด 4 มุม (90°) | ท่อตั้งแต่ 14\" ขึ้นไป วัดละเอียด 8 มุม",
+    "audioFile": "audio_part4/p4_s07_flange_gap_check.mp3",
+    "audioDurationSec": 28.569,
+    "durationInFrames": 880,
+    "engine": "gemini-3.8-flash-lite-tts"
+  },
+  {
+    "id": "p4_s08_docs_workflow",
+    "chapter": 4,
+    "title": "เอกสารสำคัญ 3 ชนิด & กระบวนการตรวจรับ 3 ระดับ",
+    "subtitle": "3 เอกสารหลัก (Blind List • Torque Table • Check Sheet) | 3-Tier Flow: Contractor → QA/QC → Joint Checker",
+    "audioFile": "audio_part4/p4_s08_docs_workflow.mp3",
+    "audioDurationSec": 36.499,
+    "durationInFrames": 1117,
+    "engine": "gemini-3.8-flash-lite-tts"
+  },
+  {
+    "id": "p4_s09_joint_checker_final",
+    "chapter": 4,
+    "title": "Joint Checker Trick Points & การลงนามส่งมอบเดินระบบ (Zero Leak)",
+    "subtitle": "Joint Checker Final Sign-off: ตรวจ Torque Table • Hammer Test • ไฟฉายส่องปะเก็น • เกลียว ≥1 → ✓ ZERO LEAK PASSED",
+    "audioFile": "audio_part4/p4_s09_joint_checker_final.mp3",
+    "audioDurationSec": 39.29,
+    "durationInFrames": 1224,
+    "engine": "gemini-3.8-flash-lite-tts"
+  }
+]

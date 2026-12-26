@@ -1,130 +1,90 @@
-นี่คือการถอดรหัสวิดีโอฝึกอบรมอุตสาหกรรมชุด **Joint Integrity Part 4/4: Bolt Tightening, Sequence & Inspection** อย่างละเอียดครบถ้วน สำหรับนำไปรีเมคเป็นวิดีโอ 1080p Hybrid 2D+3D ทันสมัยสำหรับ GC (PTT Global Chemical) โดยวิศวกรอาวุโส (เสียงชาย Charon ลงท้าย "ครับ")
+นี่คือเอกสารวิเคราะห์โครงสร้างทางวิศวกรรมและสคริปต์บทพูดฉบับสมบูรณ์ของ **Joint Integrity Part 4/4 — Bolt Tightening, Sequence & Inspection** (มาตรฐาน GC / GCRP-10 & ASME PCC-1) ที่เกลาคำศัพท์เทคนิค แก้สัญลักษณ์คณิตศาสตร์ในบทพูด และซิงก์ตรงกับ `script_part4_full.json` และ `part4_storyboard.md` แบบ 100% สำหรับผลิตวิดีโอ **1080p Hybrid 2D+3D** (โลโก้ GC อย่างเดียว, เสียงบรรยายชายอาวุโส `Charon` 0.95x Beat-Synced) ครับ
 
 ---
 
-# ส่วนที่ 1: สรุปเนื้อหาและสไลด์เรียงตามเวลา (Timestamped Visual & Engineering Breakdown)
+# ส่วนที่ 1: สรุปเนื้อหาทางวิศวกรรมเรียงตามหัวข้อ (9 Core Engineering Sections)
 
-### 1. Intro & Agenda (00:00 - 00:23)
-* **หัวข้อภาษาไทย:** บทนำและการขันโบลต์ (Bolt Tightening)
-* **English Technical Terms:** Bolt Tightening, Clamping Force, Torque Value, Bolt Sequence, ASME PCC-1.
-* **เนื้อหา/ภาพประกอบ:** ภาพโรงงานปิโตรเคมี, แอนิเมชันช่างขันหน้าแปลน (Flange Assembly), ไดอะแกรมหัวข้อหลัก 2 ส่วน
-  1. *Bolt Tightening Method & Torque Value (Refer GCRP-10)*: Manual Bolt Torque, Hydraulic Bolt Torque, Bolt Tension.
-  2. *Bolt Sequence*: Start Pattern (ASME PCC-1 Legacy Pattern / Modified Legacy Pattern).
+### 1. บทนำและขอบเขตเนื้อหา (Bolt Tightening Overview)
+- **2 หัวข้อหลักของ Part 4/4:**
+  1. การเลือกวิธีขันโบลต์ (**Bolt Tightening Method**) และค่าทอร์ก (**Torque Value**) ตามมาตรฐาน **GCRP-10**
+  2. ลำดับการขันโบลต์ (**Bolt Sequence**) และการขัน 4 รอบตามมาตรฐาน **ASME PCC-1**
 
----
+### 2. แรงกดประทับที่มีคุณภาพ (Quality Clamping Force)
+- **นิยาม:** แรงกดประทับระหว่างหน้าแปลนสองฝั่งที่เอาชนะความดันภายในท่อได้โดยไม่รั่วไหล และไม่สูงเกินจนปะเก็นหรือเกลียวโบลต์เสียหาย
+- **วิธีควบคุมและวัดแรงดึงโบลต์:** Manual Torque Wrench, Hydraulic Bolt Torque, Hydraulic Bolt Tensioning, การวัดระยะยืดตัว (Bolt Elongation), Direct Tension Indicator (DTI), และ Turn of the Nut
 
-### 2. Clamping Force & Torque Table Guidelines — GCRP-10 (00:23 - 02:16)
-* **หัวข้อภาษาไทย:** แรงกดประทับ (Clamping Force) และเกณฑ์การเลือกวิธีขันตามตาราง GCRP-10
-* **English Technical Terms:** Clamping Force, Direct Tension Indicator (DTI), Bolt Elongation, Turn of the Nut, Manual Torque Wrench, Hydraulic Bolt Torque, Bolt Tensioning, Hydrogen Service, Flange Joint.
-* **ภาพประกอบ:** แอนิเมชันวงกลม Clamping Force (แยกระหว่าง Hand Tighten, Torque, Bolt Tensioning, Bolt Elongation, DTI, Turn of the Nut) + ตาราง Torque Table แยกตามสี (Color Code):
-  * **White (ขาว):** Torque < 200 ft-lb และ Bolt size < 1" $\rightarrow$ ใช้ Conventional Spanner / Hand Tighten หรือ Torque Wrench
-  * **Yellow/Orange (เหลือง/ส้ม):** Torque $\ge$ 200 ft-lb และ Bolt size < 1" $\rightarrow$ ใช้ Torque Wrench หรือ Hydraulic Bolt Torque
-  * **Green (เขียว):** Bolt size > 1" ขึ้นไป แต่ไม่ถึง 2" $\rightarrow$ ใช้ Hydraulic Bolt Torque หรือ Bolt Tensioning (รวม Hydrogen service $\ge$ 1.5")
-  * **Blue (ฟ้า):** Bolt size $\ge$ 2" ขึ้นไป $\rightarrow$ ใช้ Bolt Tensioning (ใช้ได้ทุก Flange joint) + Bolt size 1.5" ถึง 1.7/8" Hydrogen service ก็ใช้ Bolt Tensioning ได้
+### 3. ตารางเลือกวิธีขันโบลต์ 4 แถบสี (มาตรฐาน GCRP-10)
+- **แถบสีขาว (White):** `Torque < 200 ft-lb` และ `Bolt < 1"` $\rightarrow$ ประแจธรรมดา (Conventional Spanner) หรือ Torque Wrench
+- **แถบสีเหลือง (Yellow):** `Torque ≥ 200 ft-lb` และ `Bolt < 1"` $\rightarrow$ Torque Wrench หรือ Hydraulic Bolt Torque
+- **แถบสีเขียว (Green):** `1" ≤ Bolt < 2"` $\rightarrow$ Hydraulic Bolt Torque หรือ Bolt Tensioning
+- **แถบสีฟ้า (Blue):** `Bolt ≥ 2"` (และงาน **Hydrogen Service** ขนาด `≥ 1.5"`) $\rightarrow$ ใช้ **Bolt Tensioning**
 
----
+### 4. ลำดับการขันไขว้ฝั่งตรงข้าม (ASME PCC-1 Star Pattern)
+- **หลักการ:** ขันสลับฝั่งตรงข้าม (Cross / Star Pattern — เช่น หน้าแปลน 8 โบลต์: `1 → 2 → 3 → 4 → 5 → 6 → 7 → 8`) เพื่อให้หน้าแปลนกดทับปะเก็นยุบตัวขนานกันสม่ำเสมอ ไม่เอียงหรือบิดตัว
 
-### 3. Bolt Sequence & 4-Round Tightening Steps (02:16 - 03:19)
-* **หัวข้อภาษาไทย:** ลำดับการขันโบลต์ (Bolt Sequence) และกราฟแรงดึงโบลต์ในแต่ละรอบ
-* **English Technical Terms:** ASME PCC-1, Star Pattern, Legacy Pattern, 4-Round Tightening (30% $\rightarrow$ 60% $\rightarrow$ 100% $\rightarrow$ Final 100% Counterclockwise), Bolt Load Balancing.
-* **ภาพประกอบ:** วงกลมลำดับการขัน 8 โบลต์ (Star Pattern / Alternative Pattern F1: Modified Legacy Pattern) + กราฟ Bolt Load ในแต่ละ Torque Step:
-  * **Round 1 (รอบที่ 1):** 30% ของ Target Torque (ตาม Star Pattern)
-  * **Round 2 (รอบที่ 2):** 60% ของ Target Torque (ตาม Star Pattern)
-  * **Round 3 (รอบที่ 3):** 100% ของ Target Torque (ตาม Star Pattern)
-  * **Round 4 (รอบที่ 4 / Final 100%):** ขันซ้ำ 100% ตามเข็มนาฬิกา (Counterclockwise / Clockwise final pass ตามคลิปบรรยายว่า *ขันนัดตามเข็มนาฬิกาจนครบทุกตัว และจนกว่าจะไม่มี Nut หมุนตาม*) เพื่อแก้ปัญหา Bolt Load Drop และปรับ Balance Load ของโบลต์ทุกตัว
+### 5. ขั้นตอนการขัน 4 รอบ & การแก้ปัญหา Bolt Relaxation (4-Round Tightening)
+- **รอบที่ 1:** ขัน **30%** ของ Target Torque ตามผัง Star Pattern
+- **รอบที่ 2:** ขัน **60%** ของ Target Torque ตามผัง Star Pattern
+- **รอบที่ 3:** ขัน **100%** ของ Target Torque ตามผัง Star Pattern
+- **รอบที่ 4 (Final Rotational Pass):** ขันซ้ำที่ **100%** ไล่เรียงนัทวนตามเข็มนาฬิกาทีละตัวจนครบทุกตัว และทำซ้ำจนกว่าจะไม่มีนัทตัวใดหมุนตาม เพื่อชดเชย **Bolt Relaxation (Elastic Interaction)** และปรับสมดุลแรงดึง (**Balance Load**)
 
----
+### 6. แนวปฏิบัติหน้างานก่อนเริ่มขันทอร์ก (Pre-Torque Good Practice)
+1. ตรวจสอบ **Flange Alignment** ให้ผ่านเกณฑ์ ASME PCC-1
+2. ใส่ **ปะเก็นใหม่ (New Gasket)** ตรงตามชนิด ขนาด และ Class Rating
+3. ทาสารหล่อลื่น Anti-Seize และ **เขียนมาร์กหมายเลขลำดับการขัน** บนขอบหน้าแปลนให้ชัดเจน
+4. ขันตึงมือ (**Hand Tighten**) ให้ครบทุกตัว โดยใช้แรงไม่เกิน **20% ของ Target Torque**
 
-### 4. Good Practice for Flange Assembly (03:20 - 06:09)
-* **หัวข้อภาษาไทย:** แนวปฏิบัติที่ดีในการประกอบหน้าแปลน (Good Practice for Flange Assembly)
-* **English Technical Terms:** Flange Alignment, Gasket Installation, Bolt Lubrication, Flange Gap, Hand Tighten, Pre-load, Star Pattern, Flange Gap Check (45°, 90°, 180°, 270° deg for size < 12", และ 8 จุดสำหรับ size $\ge$ 14").
-* **ขั้นตอนปฏิบัติหน้างาน:**
-  1. ตรวจสอบหน้าแปลน (Flange Alignment) ให้อยู่ในค่ามาตรฐาน
-  2. ใส่ปะเก็น (Gasket) ให้ถูกต้องตาม Material, Size, Rating
-  3. ตรวจสอบจำนวนโบลต์ นัท และการมาร์กหน้าแปลน
-  4. ขันนัทเข้ากับโบลต์ด้วยมือจนตึงมือ (Hand Tighten / Pre-load ไม่เกิน 20% ของค่า Torque)
-  5. วัด Flange Gap ให้เท่ากันทั้ง 4 หรือ 8 จุด
-  6. ขัน Torque ตาม Star Pattern 4 รอบ (30% $\rightarrow$ 60% $\rightarrow$ 100% $\rightarrow$ Final 100% ครบรอบตามเข็มนาฬิกา) พร้อมเช็ค Flange Gap ทุกรอบ
+### 7. การวัดระยะช่องว่างรอบหน้าแปลน (4-Point & 8-Point Flange Gap Check)
+- วัดระยะ **Flange Gap** ด้วย Feeler Gauge / Vernier / Taper Gauge หลัง Hand Tighten และหลังจบทุกรอบของการขัน:
+  - หน้าแปลนขนาด **น้อยกว่า 12 นิ้ว (`< 12"`)**: วัดเทียบความขนาน **4 มุม** (ห่างกันมุมละ `90°`)
+  - หน้าแปลนขนาด **ตั้งแต่ 14 นิ้วขึ้นไป (`≥ 14"`)**: วัดเทียบความขนานละเอียด **8 มุม**
 
----
+### 8. เอกสารสำคัญ 3 ชนิด & กระบวนการตรวจรับ 3 ระดับ (3-Tier Inspection Workflow)
+- **เอกสาร 3 ชนิด:** 1) `Isolation Blind List`, 2) `Torque Table (GCRP-10)`, 3) `Flange Assembly Check Sheet`
+- **3-Tier Inspection Flow:** `Contractor Assembly` $\rightarrow$ `Contractor QA/QC (First Inspection)` $\rightarrow$ `Joint Checker (Final Verification)` $\rightarrow$ ส่งมอบให้ `Plant Operation`
 
-### 5. Essential Documents & Joint Checker Role (06:10 - 12:22)
-* **หัวข้อภาษาไทย:** เอกสารที่จำเป็นและบทบาทหน้าที่ของ Joint Checker ตามมาตรฐาน ASME PCC-1
-* **English Technical Terms:** Isolation Blind, Torque Table, Flange Assembly Check Sheet, QA/QC Inspector, Joint Checker, Hammer Testing, Feeler Gauge, Flange Gap.
-* **เอกสารที่ต้องเตรียม:**
-  1. *Isolation Blind List*: ตรวจสอบความถูกต้องจำนวน Flange joint
-  2. *Torque Table*: อ้างอิง Bolt tightening method & torque value
-  3. *Flange Assembly Check Sheet*: บันทึกข้อมูล Actual bolt installation
-* **ขั้นตอนการตรวจสอบ (Inspection Flow — Contractor $\rightarrow$ QA/QC $\rightarrow$ Joint Checker):**
-  * **Contractor Assembly:** ประกอบ, หล่อลื่นโบลต์, ขันตาม Star Pattern 4 รอบ, วัด Flange Gap
-  * **QA/QC Inspection:** ตรวจสอบ Alignment, ไฟฉาย/กระจกส่อง Gasket (ไม่ให้ชนโบลต์/พัง), เคาะโบลต์นัทด้วยค้อน (Hammer testing) เช็คความแน่น/ไม่หลวม, ตรวจสอบ Bolt engagement (เหลืออย่างน้อย 1 เกลียว), ตรวจสอบค่า Torque ใน Check sheet
-  * **Joint Checker (Final Inspection):** ตรวจซ้ำตามขั้นตอนเดียวกันก่อนส่งมอบงานให้ Plant Operation
+### 9. เทคนิคการตรวจสอบขั้นสุดท้ายของ Joint Checker (Item 6 Final Sign-off)
+1. ตรวจวิธีขันและค่าทอร์กใน Check Sheet ให้ตรงกับ **Torque Table** และ **Isolation Blind List**
+2. **Hammer Testing:** ใช้ค้อนทองเหลืองเคาะเช็กเสียงความแน่นที่หัว Heavy Hex Nut ทุกตัว
+3. **Flashlight & Mirror Check:** ส่องไฟฉายและกระจกพับตรวจปะเก็นในช่องหน้าแปลนว่าอยู่ในตำแหน่งสมบูรณ์ ไม่ชนโบลต์
+4. สุ่มตรวจระยะเกลียว **Bolt Engagement $\ge 1$ เกลียวเต็ม** $\rightarrow$ ลงนามอนุมัติใน Check Sheet มุ่งสู่เป้าหมาย **Zero Leak**
 
 ---
 
-# ส่วนที่ 2: ดราฟต์บทพูดภาษาไทยแบ่งฉาก (Ready-to-Use Thai Narration Script — เสียงชาย Charon)
+# ส่วนที่ 2: บทพูดภาษาไทยฉบับสมบูรณ์ 9 ซีน (ซิงก์ตรงกับ `script_part4_full.json` — เสียงชาย Charon)
 
----
+### `p4_s01_intro` (Ch.1) — Bolt Tightening — Methods, Torque Values & Sequences
+- **บทพูด:** สวัสดีครับ ยินดีต้อนรับเข้าสู่หลักสูตร Joint Integrity Part 4 ตอนสุดท้าย เรื่อง Bolt Tightening หรือขั้นตอนการขันโบลต์หน้าแปลนและตรวจสอบขั้นสุดท้ายครับ เนื้อหาในตอนนี้แบ่งออกเป็น 2 ส่วนสำคัญ คือ หนึ่ง การเลือกวิธีขันโบลต์และค่า Torque ที่เหมาะสมตามมาตรฐาน GCRP-10 และสอง ลำดับการขันโบลต์หรือ Bolt Sequence ตามมาตรฐาน ASME PCC-1 เพื่อให้หน้าแปลนทุกจุดปิดสนิทปลอดภัยครับ
+- **ซับไตเติล:** `Joint Integrity Part 4/4 — Bolt Tightening Methods (GCRP-10) & ASME PCC-1 Sequence`
 
-### S01: บทนำและการขันโบลต์ (Bolt Tightening Introduction)
-* **Visual / 3D Hardware Idea:** แอนิเมชันท่ออุตสาหกรรม 3D ซูมเข้าที่หน้าแปลน (Flange) พร้อมกราฟิกไตเติล "Bolt Tightening" และตัวละครวิศวกรสาวชี้ไปที่หัวข้อหลัก
-* **บทพูด (Narration):**สวัสดีครับทุกท่าน ในหัวข้อสุดท้ายนี้ เราจะมาเรียนรู้ในเรื่องของ Bolt Tightening หรือการขันโบลต์หน้าแปลนกันนะครับ โดยเนื้อหาหลักจะแบ่งออกเป็น 2 ส่วนสำคัญ ดังนี้ครับ 
-  1. การเลือก Bolt Tightening Method และ Torque Value ที่ถูกต้องและเหมาะสม 
-  2. Bolt Sequence ลำดับการขันโบลต์ที่จะต้องถูกต้องตาม Recommendation หรือ Standard ครับ
-* **ซับไตเติลสรุป:** Bolt Tightening: Methods, Torque Values & Sequences | มาตรฐานการขันโบลต์หน้าแปลน
+### `p4_s02_clamping_force` (Ch.1) — แรงกดประทับที่มีคุณภาพ (Quality Clamping Force)
+- **บทพูด:** หัวใจของการขันโบลต์คือการสร้าง Clamping Force หรือแรงกดประทับระหว่างหน้าแปลนทั้งสองฝั่งให้เหมาะสมครับ แรงกดที่ดีต้องเอาชนะความดันภายในท่อได้โดยไม่เกิดการรั่วไหล และต้องไม่สูงเกินไปจนทำให้ปะเก็นหรือเกลียวโบลต์ชำรุดเสียหาย ซึ่งในงานอุตสาหกรรมสามารถควบคุมและวัดแรงดึงโบลต์ได้หลายวิธี ทั้งการขันด้วยประแจทอร์ก การดึงด้วยระบบไฮดรอลิกหรือ Bolt Tensioning รวมถึงการวัดระยะยืดตัวของโบลต์หรือ Bolt Elongation ครับ
+- **ซับไตเติล:** `Quality Clamping Force — ชนะความดันภายใน ไม่รั่ว ไม่ทำปะเก็นเสียหาย (Torque • Tensioning • Elongation)`
 
----
+### `p4_s03_gcrp10_table` (Ch.1) — เกณฑ์เลือกเครื่องมือขันโบลต์ 4 แถบสี (มาตรฐาน GCRP-10)
+- **บทพูด:** สำหรับการเลือกเครื่องมือขันโบลต์ตามมาตรฐาน GCRP-10 จะแบ่งตามขนาดโบลต์และค่าทอร์กเป็น 4 แถบสีครับ แถบสีขาว ค่าทอร์กน้อยกว่า 200 ฟุตปอนด์ และโบลต์เล็กกว่า 1 นิ้ว ใช้ประแจธรรมดาหรือประแจทอร์กได้ แถบสีเหลือง ค่าทอร์กตั้งแต่ 200 ฟุตปอนด์ขึ้นไป และโบลต์เล็กกว่า 1 นิ้ว แนะนำให้ใช้ประแจทอร์กหรือ Hydraulic Bolt Torque แถบสีเขียว โบลต์ขนาด 1 นิ้วขึ้นไปแต่ไม่ถึง 2 นิ้ว ให้ใช้ Hydraulic Bolt Torque หรือ Bolt Tensioning และแถบสีฟ้า โบลต์ขนาดตั้งแต่ 2 นิ้วขึ้นไป รวมถึงงาน Hydrogen Service ขนาด 1.5 นิ้วขึ้นไป แนะนำให้ใช้ Bolt Tensioning ครับ
+- **ซับไตเติล:** `GCRP-10 Color Guide: ขาว (<200 ft-lb, <1") • เหลือง (≥200 ft-lb, <1") • เขียว (1"–<2") • ฟ้า (≥2" / H₂ → Tensioning)`
 
-### S02: Clamping Force & Torque Table (GCRP-10)
-* **Visual / 3D Hardware Idea:** แสดงไดอะแกรม Clamping Force แยกย่อยเป็น Torque, Bolt Tensioning, Elongation และแสดงตาราง GCRP-10 ไฮไลท์สีขาว, เหลือง, เขียว, ฟ้า
-* **บทพูด (Narration):**Clamping Force ที่มีคุณภาพ ในที่นี้หมายถึง แรงกดระหว่างหน้าแปลนสองด้านจากการขันโบลต์เวลาที่เหมาะสม ที่สามารถชนะแรงภายในได้ ไม่เกิดการรั่วไหล และไม่ทำให้ประเก็นโบลต์ชำรุดเสียหาย และยังส่งผลต่ออายุการใช้งานด้วยครับ 
-  สำหรับการเลือกใช้ Bolt Tightening Method และ Torque Value อ้างอิงตาม GCRP-10 มีข้อแนะนำดังตาราง Torque ครับ:
-  - ค่า Torque น้อยกว่า 200 ฟุต-ปอนด์ และขนาดโบลต์น้อยกว่า 1 นิ้ว แสดงด้วยเฉดสีขาว สามารถใช้ประแจธรรมดาหรือประแจทอร์กได้ครับ
-  - ค่า Torque มากกว่า 200 ฟุต-ปอนด์ และขนาดโบลต์น้อยกว่า 1 นิ้ว เฉดสีเหลือง แนะนำให้ใช้ประแจทอร์ก หรือไฮดรอลิกโบลต์ทอร์กครับ
-  - โบลต์ไซส์ตั้งแต่ 1 นิ้วขึ้นไป แต่ไม่ถึง 2 นิ้ว เฉดสีเขียว แนะนำให้ใช้ไฮดรอลิกโบลต์ทอร์ก หรือโบลต์เทนชัน
-  - โบลต์ไซส์ตั้งแต่ 2 นิ้วขึ้นไป เฉดสีฟ้า แนะนำให้ใช้โบลต์เทนชันครับ
-* **ซับไตเติลสรุป:** Clamping Force & GCRP-10 Torque Selection Guidelines | เกณฑ์เลือกวิธีขันตามขนาดและทอร์ก
+### `p4_s04_star_pattern` (Ch.2) — ลำดับการขันไขว้ (ASME PCC-1 Star Pattern)
+- **บทพูด:** ในส่วนของลำดับการขันโบลต์หรือ Bolt Sequence ตามมาตรฐาน ASME PCC-1 จะใช้หลักการขันไขว้ฝั่งตรงข้าม หรือ Star Pattern ครับ ตัวอย่างเช่นหน้าแปลน 8 รูโบลต์ จะเริ่มขันจากตัวที่ 1 ข้ามไปตัวที่ 2 ฝั่งตรงข้าม แล้วสลับแนวตั้งเป็นตัวที่ 3 และ 4 จากนั้นขันทแยงมุมเป็นตัวที่ 5, 6, 7 และ 8 ตามลำดับ การขันไขว้แบบนี้ช่วยให้หน้าแปลนบีบอัดปะเก็นลงพร้อมกันอย่างสม่ำเสมอ ไม่เอียงไปด้านใดด้านหนึ่งครับ
+- **ซับไตเติล:** `ASME PCC-1 Star Pattern (8-Bolt): ขันไขว้ตรงข้าม 1→2 • 3→4 • 5→6 • 7→8 กดปะเก็นยุบตัวสม่ำเสมอ`
 
----
+### `p4_s05_four_rounds` (Ch.2) — การขัน 4 รอบ & การปรับสมดุลแรงดึง (4-Round Tightening)
+- **บทพูด:** การขันอัดด้วยค่าทอร์กมาตรฐานกำหนดให้แบ่งขันออกเป็น 4 รอบครับ รอบที่ 1 ขันที่ 30 เปอร์เซ็นต์ของค่าทอร์กเป้าหมายตามผัง Star Pattern รอบที่ 2 เพิ่มเป็น 60 เปอร์เซ็นต์ตาม Star Pattern รอบที่ 3 ขันเต็ม 100 เปอร์เซ็นต์ตาม Star Pattern และรอบที่ 4 คือ Final Rotational Pass ใช้ค่าทอร์ก 100 เปอร์เซ็นต์ ขันไล่เรียงนัทวนตามเข็มนาฬิกาทีละตัวจนครบทุกตัว และขันซ้ำจนกว่าจะไม่มีนัทตัวใดหมุนตาม เพื่อชดเชยการคลายตัวหรือ Bolt Relaxation และปรับสมดุลแรงดึงโบลต์ทุกตัวให้เท่ากันครับ
+- **ซับไตเติล:** `4-Round Tightening: 30% (Star) → 60% (Star) → 100% (Star) → รอบ 4: 100% วนตามเข็มจนนัทหยุดหมุน (Balance Load)`
 
-### S03: Bolt Sequence & 4-Round Tightening
-* **Visual / 3D Hardware Idea:** แอนิเมชันแสดง Star Pattern 8 โบลต์ พร้อมตัวเลขลำดับการขัน และกราฟแสดง Bolt Load ในรอบที่ 1 ถึง 4
-* **บทพูด (Narration):**ในส่วนที่ 2 Torque Sequence จะใช้หลักการ Star Pattern และจำนวนรอบตาม Legacy จาก ASME PCC-1 โค้ดครับ โดยแนะนำให้ทำ Tightening 4 รอบ ดังนี้ครับ:
-  - รอบที่ 1: ขันที่ 30 เปอร์เซ็นต์ของค่าทอร์ก ตามหลักการ Star Pattern
-  - รอบที่ 2: ขันที่ 60 เปอร์เซ็นต์ของค่าทอร์ก ตามหลักการ Star Pattern
-  - รอบที่ 3: ขันที่ 100 เปอร์เซ็นต์ของค่าทอร์ก ตามหลักการ Star Pattern
-  - รอบที่ 4: Final 100 เปอร์เซ็นต์ ขันนัดตามเข็มนาฬิกาอีก 1 ตัว จนกว่าจะไม่มี Nut หมุนตามครับ
-  เหตุผลที่ต้องทำรอบที่ 4 เนื่องจากเมื่อทำรอบ 3 แล้ว โบลต์โหลดจะเกิดพฤติกรรมคลายตัว (Relaxation) จึงจำเป็นต้องมี Final round อีกรอบเพื่อให้โบลต์บาลานซ์โหลดครับผม
-* **ซับไตเติลสรุป:** Bolt Sequence: ASME PCC-1 Star Pattern & 4-Round Tightening | ลำดับการขันดาว 4 รอบ
+### `p4_s06_field_steps` (Ch.3) — แนวปฏิบัติหน้างานก่อนเริ่มขันทอร์ก (Pre-Torque Good Practice)
+- **บทพูด:** ก่อนเริ่มลงเครื่องมือขันทอร์ก ช่างประกอบหน้าแปลนต้องปฏิบัติตามขั้นตอน Good Practice ดังนี้ครับ หนึ่ง ตรวจสอบ Flange Alignment ให้อยู่ในเกณฑ์มาตรฐาน สอง ใส่ปะเก็นใหม่ให้ตรงตามชนิด ขนาด และ Class Rating สาม ทาสารหล่อลื่นโบลต์และเขียนมาร์กหมายเลขลำดับการขันลงบนขอบหน้าแปลนให้ชัดเจน และสี่ ประกอบโบลต์กับนัทแล้วขันด้วยมือจนตึงมือ หรือ Hand Tighten โดยใช้แรงไม่เกิน 20 เปอร์เซ็นต์ของค่าทอร์กเป้าหมายครับ
+- **ซับไตเติล:** `Pre-Torque Steps: 1) Alignment • 2) ใส่ปะเก็นตรงสเปก • 3) ทาสารหล่อลื่น & มาร์กเลขลำดับ • 4) Hand Tighten (≤20%)`
 
----
+### `p4_s07_flange_gap_check` (Ch.3) — การตรวจวัดช่องว่างรอบหน้าแปลน (4-Point & 8-Point Flange Gap Check)
+- **บทพูด:** หลังจากขันตึงมือแล้ว ต้องวัดระยะช่องว่างหรือ Flange Gap รอบหน้าแปลนให้เท่ากันก่อนเริ่มขันทอร์ก และตรวจซ้ำในทุกรอบของการขันครับ สำหรับหน้าแปลนขนาดน้อยกว่า 12 นิ้ว ให้วัดเทียบความขนานทั้งหมด 4 มุม ห่างกันมุมละ 90 องศา ส่วนหน้าแปลนขนาดใหญ่ตั้งแต่ 14 นิ้วขึ้นไป ต้องวัดละเอียดทั้ง 8 มุมรอบหน้าแปลน เพื่อยืนยันว่าปะเก็นถูกกดทับขนานกันตลอดกระบวนการขันทั้ง 4 รอบครับ
+- **ซับไตเติล:** `Flange Gap Check ทุกรอบการขัน: ท่อน้อยกว่า 12" วัด 4 มุม (90°) | ท่อตั้งแต่ 14" ขึ้นไป วัดละเอียด 8 มุม`
 
-### S04: Good Practice for Flange Assembly
-* **Visual / 3D Hardware Idea:** ภาพจำลอง 3D หน้าจอกริด (Blueprint) แสดงขั้นตอน Alignment หน้าแปลน, การใส่ปะเก็น, Hand Tighten, และการวัด Flange Gap ด้วย Feeler Gauge
-* **บทพูด (Narration):**หลักปฏิบัติเพื่อเป็น Good Practice สำหรับ Flange Assembly Worker มีดังนี้ครับ:
-  1. ทำการ Alignment หน้าแปลนให้อยู่ในค่ามาตรฐาน
-  2. Insert ประเก็นให้ถูกต้องตาม Material, Size และ Rating
-  3. คอนเฟิร์มจำนวนโบลต์ นัท และ Bolt Sequence
-  4. ประกอบโบลต์และนัทให้ครบ ขันด้วยมือจนตึงมือ (Hand Tighten ไม่เกิน 20% ของ Torque)
-  5. วัด Flange Gap ที่ 4 มุม (สำหรับไซส์ < 12 นิ้ว) และ 8 มุม (สำหรับไซส์ $\ge$ 14 นิ้ว) ให้อยู่ในค่ามาตรฐานก่อนเริ่มขัน Torque ตาม Star Pattern 4 รอบครับ
-* **ซับไตเติลสรุป:** Good Practice for Flange Assembly Steps | ขั้นตอนปฏิบัติงานหน้าแปลนที่ถูกต้อง
+### `p4_s08_docs_workflow` (Ch.4) — เอกสารสำคัญ 3 ชนิด & กระบวนการตรวจรับ 3 ระดับ
+- **บทพูด:** เอกสารที่ต้องใช้ควบคู่ในงานขันโบลต์มี 3 ชนิดครับ ได้แก่ หนึ่ง Isolation Blind List เพื่อเช็กจำนวนจุดต่อหน้าแปลนทั้งหมด สอง Torque Table สำหรับอ้างอิงเครื่องมือและค่าทอร์กที่ถูกต้อง และสาม Flange Assembly Check Sheet สำหรับบันทึกค่าการขันจริงครับ โดยขั้นตอนตรวจรับจะส่งต่อกัน 3 ระดับ เริ่มจากทีมช่าง Contractor ประกอบและขันตามมาตรฐาน ส่งให้ QA/QC ของผู้รับเหมาตรวจรอบแรก แล้วจึงส่งต่อให้ Joint Checker ตรวจสอบขั้นสุดท้ายก่อนส่งมอบให้ฝ่ายผลิตหรือ Plant Operation ครับ
+- **ซับไตเติล:** `3 เอกสารหลัก (Blind List • Torque Table • Check Sheet) | 3-Tier Flow: Contractor → QA/QC → Joint Checker`
 
----
-
-### S05: Essential Documents & Inspection Flow
-* **Visual / 3D Hardware Idea:** แสดงเอกสาร 3 ชนิด: Isolation Blind, Torque Table, Flange Assembly Check Sheet พร้อมภาพ Flow 3 ตัวละคร (Contractor $\rightarrow$ QA/QC $\rightarrow$ Joint Checker)
-* **บทพูด (Narration):**เอกสารที่จำเป็นต้องเตรียมพร้อมในการทำ Bolt Tightening ได้แก่ Isolation Blind สำหรับตรวจสอบจำนวน Flange joint, Torque Table อ้างอิงวิธีและค่าทอร์ก, และ Flange Assembly Check Sheet สำหรับลงข้อมูล Actual bolt installation ครับ
-  ในส่วนของกระบวนการตรวจสอบ จะเริ่มจาก Contractor Assembly ประกอบหน้าแปลนและขันโบลต์ตามมาตรฐาน จากนั้น QA/QC Contractor จะทำ First Inspection ตรวจสอบ Alignment, ส่องกล้องเช็คประเก็น, เคาะเช็คความแน่นของโบลต์ และส่งต่อให้ Joint Checker ทำ Final Inspection ก่อนส่งมอบให้ Plant Operation ครับผม
-* **ซับไตเติลสรุป:** Essential Documents & Inspection Flow | เอกสารและขั้นตอนการตรวจสอบงานหน้าแปลน
-
----
-
-### S06: Joint Checker Trick Points & Summary
-* **Visual / 3D Hardware Idea:** ภาพแอนิเมชันค้อนเคาะหัวนัด (Hammer testing), ไฟฉายส่อง Flange gap, และเช็คชีต Check Sheet รายการที่ 6
-* **บทพูด (Narration):**สำหรับ Joint Checker หรือผู้ที่ได้รับแต่งตั้ง มี Trick points ในการตรวจสอบดังนี้ครับ:
-  - ตรวจสอบความถูกต้องของ Bolt tightening method & torque table ใน Check sheet กับ Isolation blind
-  - ตรวจสอบความหนาแน่นของโบลต์และนัท โดยใช้ค้อนเคาะแบบทวนกลับ (Reverse hammering) ที่หัวเฮ็กนัท
-  - ส่องไฟฉายและกระจกพับเช็ค Gasket ว่าไม่ชนโบลต์จนพัง
-  - สุ่มตรวจสอบ Bolt engagement ต้องเหลืออย่างน้อย 1 เกลียว
-  เมื่อทุกอย่างผ่านเกณฑ์มาตรฐาน Joint Checker จะลงนามใน Flange Inspection Check Sheet เป็นอันเสร็จสิ้นกระบวนการครับ ขอบคุณครับ
-* **ซับไตเติลสรุป:** Joint Checker Inspection Trick Points & Summary | เทคนิคการตรวจสอบขั้นสุดท้ายและสรุปงาน
+### `p4_s09_joint_checker_final` (Ch.4) — Joint Checker Trick Points & การลงนามส่งมอบเดินระบบ (Zero Leak)
+- **บทพูด:** สำหรับ Joint Checker มีจุดสังเกตสำคัญในการตรวจรับขั้นสุดท้าย 4 ข้อครับ หนึ่ง ตรวจสอบวิธีขันและค่าทอร์กใน Check Sheet ให้ตรงกับ Torque Table และ Isolation Blind สอง ทำ Hammer Testing ใช้ค้อนทองเหลืองเคาะเช็กเสียงความแน่นที่หัว Heavy Hex Nut ทุกตัว สาม ใช้ไฟฉายและกระจกพับส่องช่องว่างหน้าแปลนเพื่อดูว่าปะเก็นอยู่ในตำแหน่งสมบูรณ์ไม่ชนโบลต์ และสี่ สุ่มตรวจระยะเกลียวโผล่พ้นนัทอย่างน้อย 1 เกลียวเต็ม เมื่อผ่านครบถ้วนจึงลงนามใน Check Sheet ส่งมอบเข้าสู่การเดินระบบอย่างปลอดภัย มุ่งสู่เป้าหมาย Zero Leak ครับ ขอบคุณครับ
+- **ซับไตเติล:** `Joint Checker Final Sign-off: ตรวจ Torque Table • Hammer Test • ไฟฉายส่องปะเก็น • เกลียว ≥1 → ✓ ZERO LEAK PASSED`
