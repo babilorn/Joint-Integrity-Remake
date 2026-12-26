@@ -1,0 +1,72 @@
+{
+  "title": "Joint Integrity Part 2/4 — Gasket Selection, Color Coding & Inspection (Full Hybrid 2D+3D)",
+  "voice": "Charon",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "scenes": [
+    {
+      "id": "p2_s01_intro",
+      "chapter": 1,
+      "title": "Gasket — บทบาทหน้าที่ของปะเก็นหน้าแปลน (Static Seal)",
+      "narration": "สวัสดีครับ ยินดีต้อนรับเข้าสู่หลักสูตร Joint Integrity Part 2 เรื่อง Gasket หรือหลักการเลือก ตรวจสอบ และประกอบปะเก็นหน้าแปลนตามมาตรฐาน ASME ครับ ปะเก็นคือชิ้นส่วนที่ออกแบบมาเพื่อรับแรงบีบอัดระหว่างผิวหน้าแปลนทั้งสองฝั่ง ทำหน้าที่เป็น Static Seal ปิดกั้นช่องว่างระดับจุลภาค เพื่อป้องกันไม่ให้สารเคมีหรือของไหลภายในท่อรั่วไหลออกสู่ภายนอกครับ",
+      "subtitle": "Joint Integrity Part 2/4 — Gasket Fundamentals & Static Seal Function (ASME B16.20 / PCC-1)"
+    },
+    {
+      "id": "p2_s02_gasket_types",
+      "chapter": 1,
+      "title": "3 ประเภทหลักของปะเก็นตามมาตรฐาน ASME",
+      "narration": "ปะเก็นในงานอุตสาหกรรมแบ่งออกเป็น 3 ประเภทหลักครับ ประเภทแรก Non-Metallic Gasket เช่น ปะเก็นแผ่น Non-Asbestos, PTFE และ Graphite อ้างอิงตามมาตรฐาน ASME B16.21 ประเภทที่สอง Semi-Metallic Gasket ผสมระหว่างโลหะกับวัสดุอ่อน เช่น Spiral Wound และ Kamprofile ซึ่งพบมากที่สุดในโรงงานของเรา อ้างอิงมาตรฐาน ASME B16.20 และประเภทที่สาม Metallic Gasket เช่น แหวนโลหะ Ring Type Joint สำหรับงานอุณหภูมิและความดันสูงมาก อ้างอิงมาตรฐาน ASME B16.20 เช่นเดียวกันครับ",
+      "subtitle": "3 Gasket Types: 1) Non-Metallic (ASME B16.21) • 2) Semi-Metallic (ASME B16.20) • 3) Metallic RTJ (ASME B16.20)"
+    },
+    {
+      "id": "p2_s03_spw_anatomy",
+      "chapter": 2,
+      "title": "Spiral Wound Gasket (SPW) — 3 องค์ประกอบและหน้าที่หลัก",
+      "narration": "มาดูปะเก็นที่ใช้งานแพร่หลายที่สุดในโรงงาน GC คือ Spiral Wound Gasket ซึ่งทนความดันและอุณหภูมิสูง คืนตัวได้ดี ประกอบด้วย 3 ส่วนหลักครับ หนึ่ง Inner Ring วงแหวนด้านในสุด ทำหน้าที่ป้องกันขดลวดโก่งตัวหลุดเข้าไปในท่อเมื่อถูกบีบอัด และช่วยป้องกันการกัดเซาะหรือ Erosion สอง Winding หรือ Hoop อยู่ตรงกลาง เป็นขดลวดโลหะพันสลับชั้นกับ Filler เช่น Graphite หรือ PTFE ทำหน้าที่หลักรับแรงกดและกันรั่ว และสาม Outer Ring วงแหวนด้านนอกสุด ทำหน้าที่เป็น Centering Ring จัดศูนย์กลางเวลาสอดปะเก็นเข้าหน้าแปลนครับ",
+      "subtitle": "Spiral Wound Gasket (3 Parts): 1) Inner Ring (กันโก่ง/Erosion) • 2) Winding + Filler (ซีลกันรั่ว) • 3) Outer Centering Ring"
+    },
+    {
+      "id": "p2_s04_spw_marking",
+      "chapter": 2,
+      "title": "วิธีอ่านรหัสตอก Stamping บนปะเก็น SPW (ASME B16.20)",
+      "narration": "มาตรฐาน ASME B16.20 กำหนดให้ตอกรหัสระบุสเปกไว้บนตัวปะเก็นอย่างชัดเจนครับ โดยที่ขอบวงแหวนด้านในหรือ Inner Ring จะตอกเกรดวัสดุ เช่น SS316L ส่วนบนหน้าแผ่นวงแหวนด้านนอกหรือ Outer Ring จะตอกชื่อผู้ผลิต ขนาดหน้าแปลนและระดับความดัน เช่น 4 นิ้ว Class 150 พร้อมระบุเกรดวัสดุของขดลวด Winding และชนิดของ Filler เช่น 316L คู่กับ PTFE รวมถึงรหัสมาตรฐาน ASME B16.20 เพื่อให้ตรวจสอบก่อนประกอบได้ถูกต้องครับ",
+      "subtitle": "ASME B16.20 Stamping: ขอบในตอกเกรด Inner Ring (SS316L) • แผ่นนอกตอก Size, Rating, Winding/Filler & Standard"
+    },
+    {
+      "id": "p2_s05_color_codes",
+      "chapter": 2,
+      "title": "รหัสแถบสีวัสดุ ASME B16.20 & รหัสสีความดันโรงงาน GC",
+      "narration": "นอกจากตัวอักษรที่ตอกแล้ว ขอบนอกสุดของปะเก็นยังใช้รหัสสีช่วยให้ตรวจเช็กได้แม้มองจากด้านข้างครับ สีพื้นตลอดแนวขอบนอกจะบอกชนิดโลหะ Winding เช่น สีเหลืองคือสแตนเลส 304 สีเขียวคือสแตนเลส 316L และสีฟ้าอมเขียวคือเกรด 321 ส่วนแถบสีที่คาดตัดเป็นช่วงๆ จะบอกชนิด Filler เช่น สีเทาคือ Graphite และสีขาวคือ PTFE นอกจากนี้ตามมาตรฐานโรงงาน GC ยังกำหนดให้พ่นสีระบุ Class Rating ที่ขอบปะเก็น 4 มุม เช่น สีน้ำเงินคือ 150 ปอนด์ สีเขียว 300 ปอนด์ และสีแดง 600 ปอนด์ เพื่อให้ตรวจสอบหลังประกอบได้ง่ายครับ",
+      "subtitle": "Color Code: ขอบตลอดแนว = Winding (เหลือง 304 / เขียว 316L) • แถบคาด = Filler (เทา Graphite / ขาว PTFE) • พ่น 4 มุม = Rating"
+    },
+    {
+      "id": "p2_s06_kamprofile",
+      "chapter": 2,
+      "title": "Kamprofile Gasket — โครงสร้างร่องฟันปลาและจุดเด่น",
+      "narration": "ปะเก็นสำคัญอีกชนิดคือ Kamprofile Gasket ครับ มีโครงสร้างเป็นแกนโลหะแข็งกลึงร่องฟันปลา หรือ Serrated Metal Core ทั้งสองด้าน แล้วเคลือบทับด้านนอกด้วยชั้นวัสดุอ่อน เช่น Graphite หรือ PTFE จุดเด่นคือทนอุณหภูมิและความดันสูงมาก คืนตัวได้ดีเยี่ยม ใช้แรงกดเริ่มต้นต่ำกว่า Spiral Wound และสามารถนำแกนโลหะกลับมาปรับสภาพใช้ซ้ำได้ช่วยประหยัดระยะยาว แม้จะมีราคาต่อชิ้นสูงกว่าก็ตามครับ",
+      "subtitle": "Kamprofile Gasket: แกนโลหะกลึงร่องฟันปลา (Serrated Core) หุ้ม Graphite/PTFE • ทนความดันสูง • แกนนำกลับมา Re-condition ได้"
+    },
+    {
+      "id": "p2_s07_good_condition",
+      "chapter": 3,
+      "title": "แนวปฏิบัติหน้างานและกฎเหล็กก่อนใส่ Final Gasket",
+      "narration": "แนวปฏิบัติสำคัญสำหรับทีมช่างก่อนใส่ Final Gasket มีดังนี้ครับ ตั้งแต่ขั้นตอนถอดหน้าแปลนต้องบันทึกสเปกปะเก็นเดิมเทียบกับแบบ ISO และ Piping Spec เสมอ จากนั้นตรวจนับจำนวนปะเก็นใหม่ให้ครบทุกจุดตาม Isolation Blind List รวมถึงจุด Vent, Drain และ Manhole ตรวจสภาพความสมบูรณ์ ขนาด และ Class Rating ทุกชิ้น หากพบจุดไม่ตรงสเปกต้องแจ้ง Job Owner ทันที และกฎเหล็กสำคัญคือ ห้ามนำปะเก็นเก่ากลับมาใช้ซ้ำ และห้ามใส่ปะเก็นซ้อนสองแผ่นหรือ Double Gasket โดยเด็ดขาดครับ",
+      "subtitle": "Pre-Assembly Rule: นับครบทุกจุดรวม Vent/Drain/Manhole • ไม่ตรงสเปกแจ้ง Job Owner • ห้าม Re-use และห้าม Double Gasket เด็ดขาด"
+    },
+    {
+      "id": "p2_s08_documents",
+      "chapter": 4,
+      "title": "เอกสารสำคัญ 4 ชนิดสำหรับงานตรวจสอบ Final Gasket",
+      "narration": "เอกสารบังคับ 4 ชนิดที่ต้องใช้ตรวจสอบความถูกต้องของ Final Gasket ได้แก่ หนึ่ง Plant Piping Spec สำหรับยืนยันเกรดวัสดุของปะเก็นตามประเภทของไหล สอง Isolation Blind List สำหรับตรวจเช็กจำนวนจุดต่อ ขนาด และ Class Rating ทั้งหมด สาม Piping Isometric Drawing สำหรับเทียบชนิดปะเก็นว่าเป็น Non-Asbestos, Spiral Wound หรือ Kamprofile ให้ตรงกับหน้างานจริง และสี่ Flange Assembly Check Sheet สำหรับบันทึกผลการตรวจสอบครับ",
+      "subtitle": "4 เอกสารบังคับ: 1) Plant Piping Spec • 2) Isolation Blind List • 3) Piping ISO Drawing • 4) Flange Assembly Check Sheet"
+    },
+    {
+      "id": "p2_s09_joint_checker",
+      "chapter": 4,
+      "title": "Joint Checker Trick Points — การส่องตรวจปะเก็น (ASME PCC-1 Item 2)",
+      "narration": "สำหรับ Joint Checker ในการตรวจสอบและลงบันทึกหัวข้อที่ 2 ของ Flange Inspection Sheet มีเทคนิคสำคัญดังนี้ครับ ให้ใช้ไฟฉายส่องผ่านช่องว่างหน้าแปลนร่วมกับกระจกพับในจุดที่มองยาก เพื่อตรวจยืนยันแถบสีชนิดปะเก็น วัสดุ และสีพ่น Class Rating ให้ตรงตามแบบ ตรวจยืนยันว่าใส่ปะเก็นเพียงแผ่นเดียวไม่มี Double Gasket และสังเกตขอบนอกของปะเก็นต้องไม่เบียดชนโบลต์จนเสียหาย แต่ก็ไม่ห่างจากโบลต์มากเกินไปซึ่งอาจเกิดจากใส่ผิดขนาดหรือผิด Class Rating เมื่อถูกต้องครบถ้วนจึงลงบันทึกผ่านเกณฑ์ครับ",
+      "subtitle": "Joint Checker (Item 2): ส่องไฟฉาย+กระจกตรวจรหัสสี • ไม่ใส่ Double Gasket • ขอบ OD ไม่ชนโบลต์และไม่ห่างผิดขนาด → ✓ PASSED"
+    }
+  ]
+}

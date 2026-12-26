@@ -1,0 +1,47 @@
+{
+  "p2_s01_intro": {
+    "static_seal": 17.0
+  },
+  "p2_s02_gasket_types": {
+    "non_metal": 3.52,
+    "semi_metal": 14.65,
+    "metallic": 30.18
+  },
+  "p2_s03_spw_anatomy": {
+    "inner_ring": 10.95,
+    "winding": 21.0,
+    "outer_ring": 32.1
+  },
+  "p2_s04_spw_marking": {
+    "id_stamp": 7.2,
+    "od_stamp": 12.7
+  },
+  "p2_s05_color_codes": {
+    "winding_col": 8.2,
+    "filler_col": 21.1,
+    "rating_col": 33.4
+  },
+  "p2_s06_kamprofile": {
+    "serrated": 5.55,
+    "benefits": 15.1,
+    "recond": 24.4
+  },
+  "p2_s07_good_condition": {
+    "disassembly": 4.7,
+    "count_all": 11.4,
+    "job_owner": 23.6,
+    "no_double": 28.1
+  },
+  "p2_s08_documents": {
+    "doc1": 5.55,
+    "doc2": 11.55,
+    "doc3": 18.45,
+    "doc4": 28.35
+  },
+  "p2_s09_joint_checker": {
+    "flashlight": 7.7,
+    "no_double": 20.1,
+    "od_clearance": 24.4,
+    "passed": 33.8
+  }
+}

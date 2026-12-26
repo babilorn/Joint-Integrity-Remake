@@ -1,0 +1,92 @@
+[
+  {
+    "id": "p2_s01_intro",
+    "chapter": 1,
+    "title": "Gasket — บทบาทหน้าที่ของปะเก็นหน้าแปลน (Static Seal)",
+    "subtitle": "Joint Integrity Part 2/4 — Gasket Fundamentals & Static Seal Function (ASME B16.20 / PCC-1)",
+    "audioFile": "audio_part2/p2_s01_intro.mp3",
+    "audioDurationSec": 25.545,
+    "durationInFrames": 789,
+    "engine": "cached_wav"
+  },
+  {
+    "id": "p2_s02_gasket_types",
+    "chapter": 1,
+    "title": "3 ประเภทหลักของปะเก็นตามมาตรฐาน ASME",
+    "subtitle": "3 Gasket Types: 1) Non-Metallic (ASME B16.21) • 2) Semi-Metallic (ASME B16.20) • 3) Metallic RTJ (ASME B16.20)",
+    "audioFile": "audio_part2/p2_s02_gasket_types.mp3",
+    "audioDurationSec": 42.377,
+    "durationInFrames": 1294,
+    "engine": "cached_wav"
+  },
+  {
+    "id": "p2_s03_spw_anatomy",
+    "chapter": 2,
+    "title": "Spiral Wound Gasket (SPW) — 3 องค์ประกอบและหน้าที่หลัก",
+    "subtitle": "Spiral Wound Gasket (3 Parts): 1) Inner Ring (กันโก่ง/Erosion) • 2) Winding + Filler (ซีลกันรั่ว) • 3) Outer Centering Ring",
+    "audioFile": "audio_part2/p2_s03_spw_anatomy.mp3",
+    "audioDurationSec": 39.921,
+    "durationInFrames": 1220,
+    "engine": "cached_wav"
+  },
+  {
+    "id": "p2_s04_spw_marking",
+    "chapter": 2,
+    "title": "วิธีอ่านรหัสตอก Stamping บนปะเก็น SPW (ASME B16.20)",
+    "subtitle": "ASME B16.20 Stamping: ขอบในตอกเกรด Inner Ring (SS316L) • แผ่นนอกตอก Size, Rating, Winding/Filler & Standard",
+    "audioFile": "audio_part2/p2_s04_spw_marking.mp3",
+    "audioDurationSec": 34.82,
+    "durationInFrames": 1067,
+    "engine": "cached_wav"
+  },
+  {
+    "id": "p2_s05_color_codes",
+    "chapter": 2,
+    "title": "รหัสแถบสีวัสดุ ASME B16.20 & รหัสสีความดันโรงงาน GC",
+    "subtitle": "Color Code: ขอบตลอดแนว = Winding (เหลือง 304 / เขียว 316L) • แถบคาด = Filler (เทา Graphite / ขาว PTFE) • พ่น 4 มุม = Rating",
+    "audioFile": "audio_part2/p2_s05_color_codes.mp3",
+    "audioDurationSec": 47.091,
+    "durationInFrames": 1435,
+    "engine": "cached_wav"
+  },
+  {
+    "id": "p2_s06_kamprofile",
+    "chapter": 2,
+    "title": "Kamprofile Gasket — โครงสร้างร่องฟันปลาและจุดเด่น",
+    "subtitle": "Kamprofile Gasket: แกนโลหะกลึงร่องฟันปลา (Serrated Core) หุ้ม Graphite/PTFE • ทนความดันสูง • แกนนำกลับมา Re-condition ได้",
+    "audioFile": "audio_part2/p2_s06_kamprofile.mp3",
+    "audioDurationSec": 30.389,
+    "durationInFrames": 934,
+    "engine": "cached_wav"
+  },
+  {
+    "id": "p2_s07_good_condition",
+    "chapter": 3,
+    "title": "แนวปฏิบัติหน้างานและกฎเหล็กก่อนใส่ Final Gasket",
+    "subtitle": "Pre-Assembly Rule: นับครบทุกจุดรวม Vent/Drain/Manhole • ไม่ตรงสเปกแจ้ง Job Owner • ห้าม Re-use และห้าม Double Gasket เด็ดขาด",
+    "audioFile": "audio_part2/p2_s07_good_condition.mp3",
+    "audioDurationSec": 34.853,
+    "durationInFrames": 1068,
+    "engine": "cached_wav"
+  },
+  {
+    "id": "p2_s08_documents",
+    "chapter": 4,
+    "title": "เอกสารสำคัญ 4 ชนิดสำหรับงานตรวจสอบ Final Gasket",
+    "subtitle": "4 เอกสารบังคับ: 1) Plant Piping Spec • 2) Isolation Blind List • 3) Piping ISO Drawing • 4) Flange Assembly Check Sheet",
+    "audioFile": "audio_part2/p2_s08_documents.mp3",
+    "audioDurationSec": 33.118,
+    "durationInFrames": 1016,
+    "engine": "gemini-3.8-flash-lite-tts"
+  },
+  {
+    "id": "p2_s09_joint_checker",
+    "chapter": 4,
+    "title": "Joint Checker Trick Points — การส่องตรวจปะเก็น (ASME PCC-1 Item 2)",
+    "subtitle": "Joint Checker (Item 2): ส่องไฟฉาย+กระจกตรวจรหัสสี • ไม่ใส่ Double Gasket • ขอบ OD ไม่ชนโบลต์และไม่ห่างผิดขนาด → ✓ PASSED",
+    "audioFile": "audio_part2/p2_s09_joint_checker.mp3",
+    "audioDurationSec": 36.227,
+    "durationInFrames": 1132,
+    "engine": "gemini-3.8-flash-lite-tts"
+  }
+]
